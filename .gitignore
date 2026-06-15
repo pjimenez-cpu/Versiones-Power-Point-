@@ -1,3 +1,8 @@
 build/preview/
 build/contact_sheet.png
 __pycache__/
+
+# Intermediarios regenerables del flujo de fondo+texto (la entrega .pptx ya los incrusta)
+build/assets/
+build/qa/
+build/slides.json

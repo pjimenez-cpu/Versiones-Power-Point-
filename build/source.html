@@ -1,0 +1,2945 @@
+<!DOCTYPE html>
+<!-- saved from url=(0048)file:///Users/usuario/Downloads/deck_mrm_v2.html -->
+<html lang="es"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<title>Moto Repuestos Monterrey (MRM) · Escucha social + TikTok · 13 may – 11 jun 2026</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+/* ──────────────────────────────────────────────────────────────────────────
+   ARTOOL DESIGN SYSTEM · Reportes de escucha social
+   Monocromo + un solo acento (naranja Artool #FF5A1F)
+   ────────────────────────────────────────────────────────────────────────── */
+
+/* Fuentes — si tienes las licencias, agrégalas como @font-face referenciando
+   archivos locales o un CDN. Como fallback usamos Inter (Google Fonts). */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap');
+
+/* Visby CF es comercial — si no la tienes, el fallback más cercano es Inter weight 900.
+   Para PPTX, embebir el OTF/TTF si está disponible.
+@font-face {
+  font-family: 'Visby CF';
+  src: url('path/al/VisbyCF-Heavy.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+*/
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  /* ── Core monocromo ─────────────────────────────────────────── */
+  --ink:          #0A0A0A;
+  --ink-pure:     #000000;
+  --paper:        #FFFFFF;
+  --paper-warm:   #FAFAF7;
+
+  /* ── Escala neutral ─────────────────────────────────────────── */
+  --n-50:  #F5F5F4;
+  --n-100: #EAEAE8;
+  --n-200: #D4D4D1;
+  --n-300: #B8B8B4;
+  --n-400: #8B8B87;
+  --n-500: #5C5C59;
+  --n-600: #3A3A38;
+  --n-700: #262625;
+  --n-800: #161615;
+  --n-900: #0A0A0A;
+
+  /* ── Tokens semánticos ──────────────────────────────────────── */
+  --fg-1: var(--ink);
+  --fg-2: var(--n-500);
+  --fg-3: var(--n-400);
+  --fg-inv: var(--paper);
+  --bg-1: var(--paper);
+  --bg-2: var(--n-50);
+  --bg-3: var(--n-100);
+  --bg-inv: var(--ink);
+  --line-1: var(--n-100);
+  --line-2: var(--n-200);
+  --line-strong: var(--n-900);
+
+  /* ── Accent único Artool ────────────────────────────────────── */
+  --accent:       #FF5A1F;
+  --accent-hover: #E94D14;
+  --accent-soft:  #FFE8DC;
+
+  /* ── Sentimiento (uso restringido) ──────────────────────────── */
+  --neg-fill: #B5251D;
+  --pos-fill: #1B9E4B;
+  --neu-fill: #EAEAE8;
+
+  /* ── Radii / Spacing / Shadows ──────────────────────────────── */
+  --r-xs: 4px; --r-sm: 8px; --r-md: 12px; --r-lg: 20px; --r-xl: 28px; --r-pill: 999px;
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px;
+  --sp-6: 32px; --sp-7: 48px; --sp-8: 64px; --sp-9: 96px; --sp-10: 128px;
+  --shadow-1: 0 1px 2px rgba(10,10,10,.04), 0 1px 1px rgba(10,10,10,.02);
+  --shadow-2: 0 4px 12px rgba(10,10,10,.06), 0 1px 3px rgba(10,10,10,.04);
+  --shadow-3: 0 12px 32px rgba(10,10,10,.10), 0 4px 12px rgba(10,10,10,.05);
+
+  /* ── Type families ──────────────────────────────────────────── */
+  --font-display: 'Visby CF', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-body:    'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono:    'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  /* ── Slide type scale ───────────────────────────────────────── */
+  --t-eyebrow: 22px;
+  --t-title:   72px;
+  --t-h1:      96px;
+  --t-h2:      56px;
+  --t-h3:      40px;
+  --t-body:    28px;
+  --t-small:   22px;
+  --t-micro:   18px;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.45;
+  color: var(--fg-1);
+  background: var(--n-50);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Stage / slide frame ─────────────────────────────────────── */
+deck-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding: 32px 0;
+}
+deck-stage section {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  overflow: hidden;
+  position: relative;
+  box-shadow: var(--shadow-2);
+  transform-origin: top center;
+}
+/* Responsive scale-down en viewports angostos (CSS puro, mismo patrón que las otras skills) */
+@media (max-width: 1960px) {
+  deck-stage { padding: 16px 0; }
+  deck-stage section {
+    transform: scale(calc((100vw - 32px) / 1920px));
+    margin-bottom: calc(1080px * ((100vw - 32px) / 1920px - 1));
+  }
+}
+/* PDF / impresión: tamaño nativo 1920×1080, una lámina por página (anula el escalado de pantalla). */
+@media print {
+  @page { size: 1920px 1080px; margin: 0; }
+  deck-stage { display: block; padding: 0; }
+  deck-stage section { transform: none; margin: 0; box-shadow: none; }
+  deck-stage section + section { break-before: page; }
+}
+
+.slide {
+  width: 1920px;
+  height: 1080px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Header + Frame + Footer chrome ─────────────────────────── */
+.frame {
+  padding: 64px 96px 150px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
+
+.slide-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 32px 96px;
+  border-bottom: 1px solid var(--n-100);
+}
+.slide-header .eyebrow {
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--n-500);
+}
+.slide-header .crumb {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+.slide-header .crumb b { font-weight: 700; color: var(--ink); }
+.slide-header .dot { color: var(--n-300); }
+
+.slide-footer {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px 96px;
+  font-size: 14px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--n-400);
+  font-weight: 600;
+  border-top: 1px solid var(--n-100);
+}
+.slide-footer .right { display: flex; gap: 16px; align-items: center; }
+.slide-footer img { height: 56px; opacity: .9; }
+
+/* dark variant */
+.slide.dark { background: var(--ink); color: var(--paper); }
+.slide.dark .slide-header { border-bottom-color: rgba(255,255,255,.08); }
+.slide.dark .slide-header .eyebrow,
+.slide.dark .slide-header .crumb,
+.slide.dark .slide-header .dot { color: rgba(255,255,255,.55); }
+.slide.dark .slide-header .crumb b { color: var(--paper); }
+.slide.dark .slide-footer {
+  border-top-color: rgba(255,255,255,.08);
+  color: rgba(255,255,255,.45);
+}
+.slide.dark .slide-footer img { filter: invert(1) brightness(2); }
+
+/* ── Tipografía de slide ─────────────────────────────────────── */
+.t-eyebrow {
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: var(--t-eyebrow);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--n-500);
+  margin: 0;
+}
+.t-title {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: var(--t-title);
+  line-height: 1.02;
+  letter-spacing: -0.025em;
+  margin: 0;
+  text-wrap: balance;
+}
+.t-hero {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: var(--t-h1);
+  line-height: 0.96;
+  letter-spacing: -0.03em;
+  margin: 0;
+}
+.t-h2 {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: var(--t-h2);
+  line-height: 1.02;
+  letter-spacing: -0.025em;
+  margin: 0;
+}
+.t-h3 {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: var(--t-h3);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+.t-body {
+  font-size: var(--t-body);
+  line-height: 1.45;
+  margin: 0;
+  color: var(--ink);
+  text-wrap: pretty;
+}
+.t-body--muted { color: var(--n-500); }
+.t-small {
+  font-size: var(--t-small);
+  line-height: 1.45;
+  color: var(--n-600);
+  margin: 0;
+}
+.t-micro {
+  font-size: var(--t-micro);
+  line-height: 1.4;
+  color: var(--n-500);
+  margin: 0;
+}
+
+.dark .t-eyebrow { color: rgba(255,255,255,.55); }
+.dark .t-body { color: var(--paper); }
+.dark .t-body--muted { color: rgba(255,255,255,.65); }
+.dark .t-small { color: rgba(255,255,255,.7); }
+.dark .t-micro { color: rgba(255,255,255,.55); }
+
+/* ── Layout helpers ──────────────────────────────────────────── */
+.row { display: flex; gap: 48px; }
+.col { display: flex; flex-direction: column; }
+.fill { flex: 1; }
+.gap-3 { gap: 12px; } .gap-4 { gap: 16px; } .gap-5 { gap: 24px; }
+.gap-6 { gap: 32px; } .gap-7 { gap: 48px; } .gap-8 { gap: 64px; }
+.mt-4 { margin-top: 16px; } .mt-5 { margin-top: 24px; }
+.mt-6 { margin-top: 32px; } .mt-7 { margin-top: 48px; } .mt-8 { margin-top: 64px; }
+
+.hr { height: 1px; background: var(--n-100); border: 0; margin: 0; }
+.dark .hr { background: rgba(255,255,255,.12); }
+.rule-strong { height: 4px; width: 64px; background: var(--ink); border: 0; margin: 0; }
+.dark .rule-strong { background: var(--paper); }
+
+/* ── Big number ──────────────────────────────────────────────── */
+.bignum {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 168px;
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  color: var(--ink);
+}
+.bignum.medium { font-size: 120px; }
+.bignum.small  { font-size: 88px; }
+.dark .bignum  { color: var(--paper); }
+
+/* ── Stat block ──────────────────────────────────────────────── */
+.stat {
+  display: flex; flex-direction: column; gap: 8px;
+  padding-top: 24px;
+  border-top: 1px solid var(--n-200);
+}
+.stat .label {
+  font-weight: 600; font-size: 18px;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--n-500);
+}
+.stat .value {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 64px;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+.stat .sub { font-size: 18px; color: var(--n-500); margin-top: 4px; line-height: 1.4; }
+.dark .stat { border-top-color: rgba(255,255,255,.18); }
+.dark .stat .label { color: rgba(255,255,255,.6); }
+.dark .stat .value { color: var(--paper); }
+.dark .stat .sub { color: rgba(255,255,255,.6); }
+
+/* ── Tablas Artool (hairlines, sin fills) ────────────────────── */
+.tbl { width: 100%; border-collapse: collapse; font-size: 22px; }
+.tbl th, .tbl td {
+  text-align: left;
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--n-100);
+  vertical-align: top;
+}
+.tbl thead th {
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--n-500);
+  border-bottom: 1.5px solid var(--ink);
+  padding: 12px 20px 14px;
+}
+.tbl td.num, .tbl th.num { text-align: right; font-variant-numeric: tabular-nums; }
+.tbl td.strong { font-weight: 700; }
+
+/* ── Numlist (numero + h4 + p) ──────────────────────────────── */
+.numlist { display: flex; flex-direction: column; gap: 36px; }
+.numlist .item {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: 32px;
+  align-items: start;
+}
+.numlist .num {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 56px;
+  line-height: 0.9;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  border-top: 3px solid var(--ink);
+  padding-top: 12px;
+}
+.numlist .num--accent { color: var(--accent); border-top-color: var(--accent); }
+.numlist h4 {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 30px;
+  line-height: 1.05;
+  letter-spacing: -0.015em;
+  margin: 0 0 8px;
+}
+.numlist p { font-size: 22px; line-height: 1.45; color: var(--n-600); margin: 0; }
+.dark .numlist .num { color: var(--paper); border-top-color: var(--paper); }
+.dark .numlist h4 { color: var(--paper); }
+.dark .numlist p { color: rgba(255,255,255,.7); }
+
+/* ── Quote ───────────────────────────────────────────────────── */
+.quote {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 44px;
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  text-wrap: balance;
+}
+.quote .source {
+  display: block;
+  margin-top: 28px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 18px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--n-500);
+}
+
+/* ── Chapter divider ─────────────────────────────────────────── */
+.divider {
+  display: flex; flex-direction: column;
+  justify-content: space-between;
+  padding: 96px 96px 96px;
+  height: 100%;
+  background: var(--ink);
+  color: var(--paper);
+}
+.divider .ch-num {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 380px;
+  line-height: 0.85;
+  letter-spacing: -0.05em;
+  color: var(--paper);
+}
+.divider .ch-title {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 92px;
+  line-height: 0.96;
+  letter-spacing: -0.03em;
+  max-width: 1400px;
+}
+.divider .ch-eyebrow {
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,.55);
+  margin-bottom: 24px;
+}
+.divider .ch-desc {
+  font-size: 24px;
+  line-height: 1.45;
+  color: rgba(255,255,255,.75);
+  max-width: 880px;
+  margin-top: 24px;
+}
+.divider .top-row {
+  display: flex; justify-content: space-between; align-items: flex-start;
+}
+
+/* ── Cover ───────────────────────────────────────────────────── */
+.cover {
+  background: var(--ink);
+  color: var(--paper);
+  width: 100%; height: 100%;
+  box-sizing: border-box;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  padding: 64px 96px;
+}
+.cover .top { display: flex; justify-content: space-between; align-items: center; }
+.cover .logo-row { display: flex; align-items: center; gap: 28px; }
+.cover .logo-row .sep { width: 1px; height: 56px; background: rgba(255,255,255,.25); }
+.cover img.client-logo { height: 84px; filter: brightness(1.05) contrast(1.05); }
+.cover img.artool-logo { height: 28px; }
+
+.cover .center { display: flex; flex-direction: column; justify-content: center; }
+.cover h1.cover-title {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 168px;
+  line-height: 0.92;
+  letter-spacing: -0.04em;
+  margin: 0;
+  max-width: 1400px;
+}
+.cover .cover-sub {
+  font-size: 30px;
+  line-height: 1.35;
+  color: rgba(255,255,255,.75);
+  max-width: 1100px;
+  margin-top: 36px;
+}
+.cover .cover-eyebrow {
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,.55);
+  margin-bottom: 32px;
+}
+.cover .meta {
+  display: flex; gap: 32px; align-items: center;
+  font-weight: 600; font-size: 16px;
+  letter-spacing: 0.16em; text-transform: uppercase;
+  color: rgba(255,255,255,.6);
+}
+.cover .meta .sep { color: rgba(255,255,255,.3); }
+
+/* ── Closing ─────────────────────────────────────────────────── */
+.closing {
+  background: var(--ink);
+  color: var(--paper);
+  height: 100%; width: 100%;
+  box-sizing: border-box;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  padding: 64px 96px;
+}
+
+/* ── Pills, bars, chart-wrap ─────────────────────────────────── */
+.pill {
+  display: inline-flex; align-items: center;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 16px; font-weight: 600;
+  letter-spacing: 0.04em;
+  border: 1px solid var(--n-200);
+  color: var(--n-600);
+  background: var(--paper);
+}
+.pill--neg { color: #B5251D; border-color: #E8B6B2; background: #FBEEEC; }
+.pill--pos { color: #0F6B33; border-color: #B7DFC4; background: #ECF6EF; }
+.pill--neu { color: var(--n-600); border-color: var(--n-200); background: var(--n-50); }
+
+.barbar {
+  height: 18px;
+  background: var(--n-100);
+  position: relative;
+  overflow: hidden;
+}
+.barbar > i {
+  position: absolute; top: 0; bottom: 0; left: 0;
+  background: var(--ink);
+}
+.dark .barbar { background: rgba(255,255,255,.1); }
+.dark .barbar > i { background: var(--paper); }
+
+.chart-wrap {
+  background: var(--paper);
+  border: 1px solid var(--n-200);
+  padding: 32px 40px 24px;
+  position: relative;
+}
+
+/* ── Utility ─────────────────────────────────────────────────── */
+.accent-color { color: var(--accent); }
+.neg-color { color: #B5251D; }
+.pos-color { color: #0F6B33; }
+.tabular { font-variant-numeric: tabular-nums; }
+.mono { font-family: var(--font-mono); }
+.text-balance { text-wrap: balance; }
+img { image-rendering: -webkit-optimize-contrast; }
+
+/* ── Reescalado responsive (no-presentación) · inyectado ── */
+@media (max-width: 1960px) {
+  deck-stage { padding: 16px 0; }
+  deck-stage section {
+    transform: scale(calc((100vw - 32px) / 1920px));
+    transform-origin: top center;
+    margin-bottom: calc(1080px * ((100vw - 32px) / 1920px - 1));
+  }
+}
+
+/* ── Presenter mode · fullscreen + keyboard nav ── */
+.presenter-controls {
+  position: fixed; bottom: 18px; right: 18px; z-index: 99999;
+  display: flex; gap: 6px; align-items: center;
+  background: rgba(10,10,10,0.85); color: #fff;
+  padding: 8px 12px; border-radius: 0;
+  font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, monospace;
+  font-size: 11px; letter-spacing: 0.06em;
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+}
+.presenter-controls button {
+  background: transparent; color: #fff;
+  border: 1px solid rgba(255,255,255,0.25);
+  padding: 5px 9px; font-size: 11px; cursor: pointer;
+  font-family: inherit; letter-spacing: inherit;
+  text-transform: uppercase; font-weight: 600;
+}
+.presenter-controls button:hover {
+  background: rgba(255,255,255,0.12); border-color: #FF5A1F; color: #FF5A1F;
+}
+.presenter-controls .counter { padding: 0 6px; min-width: 48px; text-align: center; }
+@media print { .presenter-controls { display: none !important; } }
+
+body.presenting { background: #000; overflow: hidden; margin: 0; }
+body.presenting section[data-label] { display: none; }
+body.presenting section[data-label].current {
+  display: block; position: fixed; top: 50%; left: 50%;
+  transform: translate(-50%, -50%) scale(min(calc(100vw / 1920px), calc(100vh / 1080px)));
+  transform-origin: center center;
+}
+
+</style>
+</head>
+<body>
+<deck-stage>
+<style>.tight-tbl th,.tight-tbl td{padding:7px 12px;}</style>
+<section data-label="01 Cover">
+  <div class="slide dark" style="width:1920px;height:1080px;position:relative;display:flex;flex-direction:column;">
+    <div class="cover" style="background:var(--ink);color:var(--paper);width:100%;height:100%;box-sizing:border-box;display:grid;grid-template-rows:auto 1fr auto;padding:64px 96px;">
+
+      <!-- TOP -->
+      <div class="top">
+        <div class="logo-row">
+          <span style="font-family:var(--font-display);font-weight:900;font-size:28px;letter-spacing:-0.01em;color:var(--paper);">MRM</span>
+          <div class="sep"></div>
+          <span style="font-family:var(--font-body);font-weight:600;font-size:17px;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,.5);">Moto Repuestos Monterrey</span>
+        </div>
+        <span style="font-family:var(--font-body);font-weight:600;font-size:15px;letter-spacing:0.18em;text-transform:uppercase;color:rgba(255,255,255,.4);">Reporte ejecutivo · Confidencial</span>
+      </div>
+
+      <!-- CENTER -->
+      <div class="center">
+        <p class="cover-eyebrow">Monitoreo digital · México · 13 may – 11 jun 2026 · Ahora con TikTok</p>
+        <h1 class="cover-title" style="font-size:136px;max-width:1500px;line-height:0.93;">La nota roja hace el ruido;<br>el motociclista vive en el<br><span class="accent-color">lifestyle y sus refacciones.</span></h1>
+        <p class="cover-sub" style="max-width:1100px;">Análisis de 38.535 publicaciones y ~6,9 M de interacciones sobre motocicletas, refacciones y cultura biker en México — integrando por primera vez TikTok. Perfil del motociclista digital, sus temas de consumo y el match con MRM.</p>
+      </div>
+
+      <!-- BOTTOM META -->
+      <div class="meta">
+        <span>38.535 publicaciones</span>
+        <span class="sep">·</span>
+        <span>6.928.671 interacciones</span>
+        <span class="sep">·</span>
+        <span>15.067 autores únicos</span>
+        <span class="sep">·</span>
+        <span>30 días · 9 plataformas</span>
+        <span style="flex:1;"></span>
+        <span style="color:rgba(255,255,255,.35);font-size:14px;letter-spacing:0.18em;">Preparado por Artool</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section data-label="02 Tabla de contenidos">
+  <div class="slide" style="width:1920px;height:1080px;position:relative;display:flex;flex-direction:column;background:var(--paper);">
+
+    <header class="slide-header">
+      <div class="eyebrow">02 · Tabla de contenidos</div>
+      <div class="crumb">
+        <span style="color:var(--n-400);font-size:16px;">MRM · Escucha social · mayo–junio 2026</span>
+      </div>
+    </header>
+
+    <div class="frame" style="padding:56px 96px 140px;flex:1;display:flex;flex-direction:column;justify-content:center;">
+
+      <p class="t-eyebrow" style="margin-bottom:36px;">Estructura del reporte</p>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:0 120px;">
+
+        <!-- Columna izquierda -->
+        <div style="display:flex;flex-direction:column;gap:0;">
+
+          <div style="display:grid;grid-template-columns:72px 1fr;gap:24px;align-items:start;padding:28px 0;border-bottom:1px solid var(--n-100);">
+            <span style="font-family:var(--font-display);font-weight:900;font-size:40px;line-height:1;letter-spacing:-0.02em;color:var(--n-300);">01</span>
+            <div>
+              <div style="font-family:var(--font-display);font-weight:900;font-size:26px;letter-spacing:-0.01em;line-height:1.1;margin-bottom:6px;">Overview — Volumen, plataformas y dinámica</div>
+              <div style="font-size:18px;color:var(--n-500);line-height:1.4;">Métricas del período, picos de conversación y dónde vive el engagement: el efecto TikTok.</div>
+            </div>
+          </div>
+
+          <div style="display:grid;grid-template-columns:72px 1fr;gap:24px;align-items:start;padding:28px 0;border-bottom:1px solid var(--n-100);">
+            <span style="font-family:var(--font-display);font-weight:900;font-size:40px;line-height:1;letter-spacing:-0.02em;color:var(--n-300);">02</span>
+            <div>
+              <div style="font-family:var(--font-display);font-weight:900;font-size:26px;letter-spacing:-0.01em;line-height:1.1;margin-bottom:6px;">Overview — Composición y tono del contexto</div>
+              <div style="font-size:18px;color:var(--n-500);line-height:1.4;">Cuánto pesa la nota roja, qué tono tiene la conversación y los temas centrales del mes.</div>
+            </div>
+          </div>
+
+          <div style="display:grid;grid-template-columns:72px 1fr;gap:24px;align-items:start;padding:28px 0;border-bottom:1px solid var(--n-100);">
+            <span style="font-family:var(--font-display);font-weight:900;font-size:40px;line-height:1;letter-spacing:-0.02em;color:var(--n-300);">03</span>
+            <div>
+              <div style="font-family:var(--font-display);font-weight:900;font-size:26px;letter-spacing:-0.01em;line-height:1.1;margin-bottom:6px;">Overview — Top publicaciones</div>
+              <div style="font-size:18px;color:var(--n-500);line-height:1.4;">Las 10 piezas con más interacciones del período, calculadas sobre ambas bases.</div>
+            </div>
+          </div>
+
+          <div style="display:grid;grid-template-columns:72px 1fr;gap:24px;align-items:start;padding:28px 0;border-bottom:1px solid var(--n-100);">
+            <span style="font-family:var(--font-display);font-weight:900;font-size:40px;line-height:1;letter-spacing:-0.02em;color:var(--accent);">04</span>
+            <div>
+              <div style="font-family:var(--font-display);font-weight:900;font-size:26px;letter-spacing:-0.01em;line-height:1.1;margin-bottom:6px;">Cap 2 — Temáticas de interés para MRM</div>
+              <div style="font-size:18px;color:var(--n-500);line-height:1.4;">Refacciones más comentadas, mantenimiento, customización y marcas: el detalle de cada narrativa.</div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Columna derecha -->
+        <div style="display:flex;flex-direction:column;gap:0;">
+
+          <div style="display:grid;grid-template-columns:72px 1fr;gap:24px;align-items:start;padding:28px 0;border-bottom:1px solid var(--n-100);">
+            <span style="font-family:var(--font-display);font-weight:900;font-size:40px;line-height:1;letter-spacing:-0.02em;color:var(--accent);">05</span>
+            <div>
+              <div style="font-family:var(--font-display);font-weight:900;font-size:26px;letter-spacing:-0.01em;line-height:1.1;margin-bottom:6px;">Cap 2 — Sentiment por temática y sus polos</div>
+              <div style="font-size:18px;color:var(--n-500);line-height:1.4;">Qué es exactamente lo negativo y lo positivo en refacciones, customización y compra.</div>
+            </div>
+          </div>
+
+          <div style="display:grid;grid-template-columns:72px 1fr;gap:24px;align-items:start;padding:28px 0;border-bottom:1px solid var(--n-100);">
+            <span style="font-family:var(--font-display);font-weight:900;font-size:40px;line-height:1;letter-spacing:-0.02em;color:var(--accent);">06</span>
+            <div>
+              <div style="font-family:var(--font-display);font-weight:900;font-size:26px;letter-spacing:-0.01em;line-height:1.1;margin-bottom:6px;">Cap 3 — Perfil del motociclista digital</div>
+              <div style="font-size:18px;color:var(--n-500);line-height:1.4;">Tipologías por conducta observable y zoom a cada perfil: intereses, marcas y repuestos.</div>
+            </div>
+          </div>
+
+          <div style="display:grid;grid-template-columns:72px 1fr;gap:24px;align-items:start;padding:28px 0;border-bottom:1px solid var(--n-100);">
+            <span style="font-family:var(--font-display);font-weight:900;font-size:40px;line-height:1;letter-spacing:-0.02em;color:var(--accent);">07</span>
+            <div>
+              <div style="font-family:var(--font-display);font-weight:900;font-size:26px;letter-spacing:-0.01em;line-height:1.1;margin-bottom:6px;">Cap 3 — Match de cada perfil con MRM</div>
+              <div style="font-size:18px;color:var(--n-500);line-height:1.4;">Conclusión y recomendación por perfil: quién compra, quién prescribe, quién no.</div>
+            </div>
+          </div>
+
+          <div style="display:grid;grid-template-columns:72px 1fr;gap:24px;align-items:start;padding:28px 0;border-bottom:1px solid var(--n-100);">
+            <span style="font-family:var(--font-display);font-weight:900;font-size:40px;line-height:1;letter-spacing:-0.02em;color:var(--n-300);">08</span>
+            <div>
+              <div style="font-family:var(--font-display);font-weight:900;font-size:26px;letter-spacing:-0.01em;line-height:1.1;margin-bottom:6px;">Cierre — Ideas accionables</div>
+              <div style="font-size:18px;color:var(--n-500);line-height:1.4;">Tres movimientos concretos que el corpus respalda con datos.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <footer class="slide-footer">
+      <span>Tabla de contenidos</span>
+      <span class="right" style="font-family:var(--font-display);font-weight:900;font-size:18px;letter-spacing:0.06em;color:var(--n-400);">artool.</span>
+    </footer>
+  </div>
+</section>
+<section data-label="03 Cap 1 · Overview — Divider">
+  <div class="slide dark" style="width:1920px;height:1080px;position:relative;display:flex;flex-direction:column;">
+    <div class="divider" style="height:100%;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;padding:64px 96px 72px;">
+
+      <div class="top-row">
+        <div>
+          <span class="ch-eyebrow" style="display:block;font-weight:700;font-size:18px;letter-spacing:0.18em;text-transform:uppercase;color:rgba(255,255,255,.55);">Capítulo 1 · Overview · Conversación general</span>
+        </div>
+        <span style="font-family:var(--font-display);font-weight:900;font-size:22px;letter-spacing:-0.01em;color:rgba(255,255,255,.4);">MRM · Escucha social · mayo–junio 2026</span>
+      </div>
+
+      <div style="display:flex;flex-direction:column;">
+        <div style="font-family:var(--font-display);font-weight:900;font-size:360px;line-height:0.82;letter-spacing:-0.05em;color:var(--paper);opacity:.12;position:absolute;left:72px;bottom:40px;pointer-events:none;user-select:none;">1</div>
+        <div class="ch-title" style="font-family:var(--font-display);font-weight:900;font-size:100px;line-height:0.94;letter-spacing:-0.03em;max-width:1400px;position:relative;z-index:1;">Overview ·<br>conversación general.</div>
+        <p class="ch-desc" style="font-size:26px;line-height:1.4;color:rgba(255,255,255,.7);max-width:1040px;margin-top:22px;position:relative;z-index:1;">38.535 publicaciones en 30 días: volumen, plataformas, tono y temas centrales. Este capítulo es el contexto completo de la categoría; del capítulo 2 en adelante, el reporte se enfoca en lo que importa a MRM: el motociclista como consumidor.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section data-label="03.1 Cap 1 · Métricas principales">
+  <div class="slide" style="width:1920px;height:1080px;position:relative;display:flex;flex-direction:column;">
+
+    <header class="slide-header">
+      <div class="eyebrow">03 · Overview · Volumen y dinámica temporal</div>
+      <div class="crumb">
+        <span style="color:var(--n-400);">3.1</span>
+        <span class="dot">·</span>
+        <b>Métricas principales del período</b>
+      </div>
+    </header>
+
+    <div class="frame" style="padding:60px 96px 140px;flex:1;display:flex;flex-direction:column;justify-content:space-between;">
+
+      <p class="t-eyebrow" style="margin-bottom:40px;">13 de mayo – 11 de junio de 2026 · México · Escucha social + TikTok</p>
+
+      <!-- Stat grid 3-up -->
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:64px;flex:1;align-items:start;">
+
+        <div class="stat" style="border-top:2px solid var(--ink);padding-top:28px;">
+          <span class="label">Publicaciones monitoreadas</span>
+          <span class="value tabular" style="font-size:88px;line-height:0.9;">38.535</span>
+          <span class="sub">38.305 de la plataforma de escucha + 230 videos de TikTok publicados en la ventana. Promedio de <strong>1.285 publicaciones / día</strong>.</span>
+        </div>
+
+        <div class="stat" style="border-top:2px solid var(--ink);padding-top:28px;">
+          <span class="value tabular" style="font-size:88px;line-height:0.9;order:2;">~6,9 M</span>
+          <span class="label" style="order:1;">Interacciones totales</span>
+          <span class="sub" style="order:3;">6.928.671 interacciones medidas. Promedio por publicación: <strong>180</strong>. Solo los 230 videos de TikTok aportan <strong>3.330.110</strong> — el 48,1% del total.</span>
+        </div>
+
+        <div class="stat" style="border-top:2px solid var(--ink);padding-top:28px;">
+          <span class="label">Autores únicos</span>
+          <span class="value tabular" style="font-size:88px;line-height:0.9;">15.067</span>
+          <span class="sub">Cuentas distintas que publicaron al menos una vez en el período (14.927 en escucha social + 140 en TikTok).</span>
+        </div>
+
+      </div>
+
+      <!-- Ficha de fuentes -->
+      <div style="margin-top:32px;padding:20px 28px;border-left:3px solid var(--accent);background:var(--n-50);">
+        <p style="font-size:17px;line-height:1.5;color:var(--n-500);">
+          <strong style="color:var(--ink);">Fuentes y criterios.</strong> Base de escucha social: 38.305 publicaciones válidas (se excluyeron 4.159 filas vacías del export original). Base TikTok (vía Apify): 5.239 videos únicos de la categoría; los 230 publicados dentro de la ventana se integran a los totales del período y la base completa se usa como panorámica de lifestyle y perfiles. Interacciones TikTok = me gusta + comentarios + compartidos. Todas las cifras del reporte están calculadas directamente sobre las bases.
+        </p>
+      </div>
+
+    </div>
+
+    <footer class="slide-footer">
+      <span>03 · Overview · Volumen y dinámica temporal</span>
+      <span class="right" style="font-family:var(--font-display);font-weight:900;font-size:18px;letter-spacing:0.06em;color:var(--n-400);">artool.</span>
+    </footer>
+  </div>
+</section>
+<section data-label="03.2 Cap 1 · Curva temporal y picos">
+  <div class="slide" style="width:1920px;height:1080px;position:relative;display:flex;flex-direction:column;">
+
+    <header class="slide-header">
+      <div class="eyebrow">03 · Overview · Volumen y dinámica temporal</div>
+      <div class="crumb">
+        <span style="color:var(--n-400);">3.2</span>
+        <span class="dot">·</span>
+        <b>Evolución diaria de publicaciones · Picos de conversación</b>
+      </div>
+    </header>
+
+    <div class="frame" style="padding:40px 96px 140px;flex:1;display:flex;flex-direction:column;gap:0;">
+
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:12px;">
+        <p class="t-eyebrow">Publicaciones por día · 13 may – 11 jun 2026 · Base de escucha social</p>
+        <span style="font-size:18px;color:var(--n-400);font-weight:600;">Total: 38.305 publicaciones</span>
+      </div>
+
+      <!-- SVG Chart -->
+      <div class="chart-wrap" style="flex:1;padding:28px 32px 18px;position:relative;border:1px solid var(--n-100);">
+        <svg viewBox="0 0 1680 560" preserveAspectRatio="xMidYMid meet" style="width:100%;height:100%;display:block;">
+          <defs>
+            <lineargradient id="curveFillMRM" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0%" stop-color="#0A0A0A" stop-opacity="0.18"></stop>
+              <stop offset="100%" stop-color="#0A0A0A" stop-opacity="0.01"></stop>
+            </lineargradient>
+          </defs>
+
+          <!-- Gridlines Y -->
+          <g stroke="#EAEAE8" stroke-width="1" stroke-dasharray="3 6">
+            <line x1="56" x2="1660" y1="60" y2="60"></line>
+            <line x1="56" x2="1660" y1="160" y2="160"></line>
+            <line x1="56" x2="1660" y1="260" y2="260"></line>
+            <line x1="56" x2="1660" y1="360" y2="360"></line>
+            <line x1="56" x2="1660" y1="460" y2="460"></line>
+          </g>
+
+          <!-- Y labels (0–1900, max corpus 1853) -->
+          <g font-family="Inter, sans-serif" font-size="17" fill="#8B8B87" text-anchor="end">
+            <text x="50" y="64">1.900</text>
+            <text x="50" y="164">1.500</text>
+            <text x="50" y="264">1.100</text>
+            <text x="50" y="364">700</text>
+            <text x="50" y="464">0</text>
+          </g>
+
+          <!-- Area fill -->
+          <path d="
+            M 56,67
+            C 66,67 74,151 111,151
+            C 128,151 137,175 166,175
+            C 183,175 192,227 221,227
+            C 238,227 247,203 276,203
+            C 293,203 302,172 332,172
+            C 349,172 358,175 387,175
+            C 404,175 413,145 442,145
+            C 459,145 468,90 497,90
+            C 514,90 523,85 553,85
+            C 570,85 579,234 608,234
+            C 625,234 634,264 663,264
+            C 680,264 689,201 718,201
+            C 735,201 744,220 774,220
+            C 791,220 800,225 829,225
+            C 846,225 855,211 884,211
+            C 901,211 910,221 939,221
+            C 956,221 965,223 995,223
+            C 1012,223 1021,238 1050,238
+            C 1067,238 1076,170 1105,170
+            C 1122,170 1131,153 1160,153
+            C 1177,153 1186,218 1216,218
+            C 1233,218 1242,168 1271,168
+            C 1288,168 1297,225 1326,225
+            C 1343,225 1352,261 1382,261
+            C 1399,261 1408,154 1437,154
+            C 1454,154 1463,100 1492,100
+            C 1509,100 1518,163 1547,163
+            C 1564,163 1573,218 1603,218
+            C 1620,218 1629,387 1660,387
+            L 1660,460 L 56,460 Z
+          " fill="url(#curveFillMRM)"></path>
+
+          <!-- Curve line -->
+          <path d="
+            M 56,67
+            C 66,67 74,151 111,151
+            C 128,151 137,175 166,175
+            C 183,175 192,227 221,227
+            C 238,227 247,203 276,203
+            C 293,203 302,172 332,172
+            C 349,172 358,175 387,175
+            C 404,175 413,145 442,145
+            C 459,145 468,90 497,90
+            C 514,90 523,85 553,85
+            C 570,85 579,234 608,234
+            C 625,234 634,264 663,264
+            C 680,264 689,201 718,201
+            C 735,201 744,220 774,220
+            C 791,220 800,225 829,225
+            C 846,225 855,211 884,211
+            C 901,221 910,221 939,221
+            C 956,221 965,223 995,223
+            C 1012,223 1021,238 1050,238
+            C 1067,238 1076,170 1105,170
+            C 1122,170 1131,153 1160,153
+            C 1177,153 1186,218 1216,218
+            C 1233,218 1242,168 1271,168
+            C 1288,168 1297,225 1326,225
+            C 1343,225 1352,261 1382,261
+            C 1399,261 1408,154 1437,154
+            C 1454,154 1463,100 1492,100
+            C 1509,100 1518,163 1547,163
+            C 1564,163 1573,218 1603,218
+            C 1620,218 1629,387 1660,387
+          " fill="none" stroke="#0A0A0A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+
+          <!-- PICO 1: 13 may · 1.853 publicaciones → x=56, y=67 -->
+          <line x1="56" x2="56" y1="65" y2="462" stroke="#FF5A1F" stroke-width="1.5" stroke-dasharray="4 4"></line>
+          <circle cx="56" cy="67" r="6" fill="#FF5A1F"></circle>
+          <rect x="58" y="38" width="460" height="38" rx="4" fill="#FF5A1F"></rect>
+          <text x="70" y="62" fill="white" font-family="Inter, sans-serif" font-weight="700" font-size="16" letter-spacing="0.04em">13 MAY · 1.853 pubs · INICIO DEL PERÍODO</text>
+
+          <!-- PICO 2: 21-22 may -->
+          <line x1="553" x2="553" y1="83" y2="462" stroke="#0A0A0A" stroke-width="1.2" stroke-dasharray="3 5"></line>
+          <circle cx="553" cy="85" r="5" fill="#0A0A0A"></circle>
+          <rect x="420" y="52" width="460" height="38" rx="4" fill="#0A0A0A"></rect>
+          <text x="433" y="76" fill="white" font-family="Inter, sans-serif" font-weight="700" font-size="15" letter-spacing="0.04em">21–22 MAY · 1.756–1.776 pubs · ACCIDENTALIDAD + VIOLENCIA</text>
+
+          <!-- PICO 3: 8 jun · 1.718 -->
+          <line x1="1492" x2="1492" y1="98" y2="462" stroke="#0A0A0A" stroke-width="1.2" stroke-dasharray="3 5"></line>
+          <circle cx="1492" cy="100" r="5" fill="#0A0A0A"></circle>
+          <rect x="1250" y="68" width="400" height="38" rx="4" fill="#0A0A0A"></rect>
+          <text x="1263" y="92" fill="white" font-family="Inter, sans-serif" font-weight="700" font-size="15" letter-spacing="0.04em">8 JUN · 1.718 pubs · DEBATE OLINIA / ITALIKA</text>
+
+          <!-- X axis labels -->
+          <g font-family="Inter, sans-serif" font-size="16" fill="#5C5C59" text-anchor="middle">
+            <text x="56" y="482">13 may</text>
+            <text x="332" y="482">18 may</text>
+            <text x="608" y="482">23 may</text>
+            <text x="884" y="482">28 may</text>
+            <text x="1160" y="482">2 jun</text>
+            <text x="1437" y="482">7 jun</text>
+            <text x="1660" y="482">11 jun</text>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Lectura bottom -->
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:48px;margin-top:18px;">
+        <div style="border-top:2px solid var(--accent);padding-top:14px;">
+          <p style="font-size:14px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);margin-bottom:6px;">Patrón general</p>
+          <p style="font-size:19px;color:var(--n-600);line-height:1.4;">Conversación sostenida sin un solo pico dominante. La accidentalidad y la violencia generan pulsos recurrentes a lo largo del mes; son el contexto de fondo de la categoría.</p>
+        </div>
+        <div style="border-top:2px solid var(--n-200);padding-top:14px;">
+          <p style="font-size:14px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--n-400);margin-bottom:6px;">Pico 21–22 may</p>
+          <p style="font-size:19px;color:var(--n-600);line-height:1.4;">Mayor volumen del período (1.756–1.776 pubs/día). Concentración de notas de nota roja vial y hechos violentos con motocicleta involucrada.</p>
+        </div>
+        <div style="border-top:2px solid var(--n-200);padding-top:14px;">
+          <p style="font-size:14px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--n-400);margin-bottom:6px;">Pico 8 jun</p>
+          <p style="font-size:19px;color:var(--n-600);line-height:1.4;">Segundo pico relevante (1.718 pubs). Reactivación del debate Olinia vs. Italika y la politización del transporte popular en motocicleta.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <footer class="slide-footer">
+      <span>03 · Overview · Volumen y dinámica temporal</span>
+      <span class="right" style="font-family:var(--font-display);font-weight:900;font-size:18px;letter-spacing:0.06em;color:var(--n-400);">artool.</span>
+    </footer>
+  </div>
+</section>
+<section data-label="04 Plataformas y distribución">
+  <div class="slide">
+    <header class="slide-header">
+      <div class="eyebrow">04 · Cap 1 · Overview</div>
+      <div class="crumb">
+        <span>4.1</span>
+        <span class="dot">·</span>
+        <b>Plataformas y distribución</b>
+      </div>
+    </header>
+    <div class="frame" style="padding-top:44px; padding-bottom:150px; flex-direction:column; gap:32px;">
+
+      <!-- Título -->
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <p class="t-eyebrow">Distribución de la conversación · cifras calculadas sobre ambas bases</p>
+        <h2 class="t-title" style="font-size:54px;">X domina el volumen; TikTok concentra casi la mitad de las interacciones</h2>
+      </div>
+
+      <!-- Dos columnas: Menciones | Engagement -->
+      <div style="display:flex; gap:56px; flex:1; min-height:0;">
+
+        <!-- Columna A: Por menciones -->
+        <div style="flex:1; display:flex; flex-direction:column; gap:0;">
+          <div style="padding-bottom:12px; border-bottom:1.5px solid var(--ink); margin-bottom:0;">
+            <span style="font-family:var(--font-body); font-weight:700; font-size:15px; letter-spacing:0.12em; text-transform:uppercase; color:var(--n-500);">Por publicaciones (n = 38.535)</span>
+          </div>
+          <table class="tbl" style="font-size:19px;">
+            <thead>
+              <tr>
+                <th style="width:210px;">Plataforma</th>
+                <th class="num" style="width:90px;">N</th>
+                <th class="num" style="width:70px;">%</th>
+                <th style="width:250px; padding-left:16px;">Peso</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="strong">X / Twitter</td>
+                <td class="num tabular">18.396</td>
+                <td class="num tabular">47,7%</td>
+                <td style="padding-left:16px; vertical-align:middle;"><div class="barbar" style="height:15px;"><i style="width:100%; background:var(--ink);"></i></div></td>
+              </tr>
+              <tr>
+                <td>Noticias online</td>
+                <td class="num tabular">8.073</td>
+                <td class="num tabular">20,9%</td>
+                <td style="padding-left:16px; vertical-align:middle;"><div class="barbar" style="height:15px;"><i style="width:44%; background:var(--ink);"></i></div></td>
+              </tr>
+              <tr>
+                <td>Blogs</td>
+                <td class="num tabular">4.570</td>
+                <td class="num tabular">11,9%</td>
+                <td style="padding-left:16px; vertical-align:middle;"><div class="barbar" style="height:15px;"><i style="width:25%; background:var(--ink);"></i></div></td>
+              </tr>
+              <tr>
+                <td>Facebook</td>
+                <td class="num tabular">4.066</td>
+                <td class="num tabular">10,6%</td>
+                <td style="padding-left:16px; vertical-align:middle;"><div class="barbar" style="height:15px;"><i style="width:22%; background:var(--ink);"></i></div></td>
+              </tr>
+              <tr>
+                <td>YouTube</td>
+                <td class="num tabular">1.498</td>
+                <td class="num tabular">3,9%</td>
+                <td style="padding-left:16px; vertical-align:middle;"><div class="barbar" style="height:15px;"><i style="width:8%; background:var(--ink);"></i></div></td>
+              </tr>
+              <tr>
+                <td>Periódicos online</td>
+                <td class="num tabular">1.181</td>
+                <td class="num tabular">3,1%</td>
+                <td style="padding-left:16px; vertical-align:middle;"><div class="barbar" style="height:15px;"><i style="width:6%; background:var(--ink);"></i></div></td>
+              </tr>
+              <tr>
+                <td>Instagram</td>
+                <td class="num tabular">501</td>
+                <td class="num tabular">1,3%</td>
+                <td style="padding-left:16px; vertical-align:middle;"><div class="barbar" style="height:15px;"><i style="width:3%; background:var(--ink);"></i></div></td>
+              </tr>
+              <tr>
+                <td class="strong" style="color:var(--accent);">TikTok</td>
+                <td class="num tabular" style="color:var(--accent);font-weight:700;">230</td>
+                <td class="num tabular" style="color:var(--accent);font-weight:700;">0,6%</td>
+                <td style="padding-left:16px; vertical-align:middle;"><div class="barbar" style="height:15px;"><i style="width:1.5%; background:var(--accent);"></i></div></td>
+              </tr>
+              <tr>
+                <td style="color:var(--n-400);">Otros</td>
+                <td class="num tabular" style="color:var(--n-400);">20</td>
+                <td class="num tabular" style="color:var(--n-400);">0,1%</td>
+                <td style="padding-left:16px; vertical-align:middle;"><div class="barbar" style="height:15px;"><i style="width:0.5%; background:var(--n-300);"></i></div></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Divider vertical -->
+        <div style="width:1px; background:var(--n-100); flex-shrink:0;"></div>
+
+        <!-- Columna B: Por engagement REAL -->
+        <div style="flex:1; display:flex; flex-direction:column; gap:0;">
+          <div style="padding-bottom:12px; border-bottom:1.5px solid var(--ink); margin-bottom:0;">
+            <span style="font-family:var(--font-body); font-weight:700; font-size:15px; letter-spacing:0.12em; text-transform:uppercase; color:var(--n-500);">Por interacciones (total = 6.928.671)</span>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:16px; margin-top:20px;">
+
+            <div style="display:flex; align-items:center; gap:16px;">
+              <div style="width:160px; font-size:19px; font-weight:700; color:var(--accent);">TikTok</div>
+              <div style="flex:1;"><div class="barbar" style="height:34px;"><i style="width:100%; background:var(--accent);"></i></div></div>
+              <div style="width:150px; text-align:right; font-size:18px; font-weight:700; font-variant-numeric:tabular-nums; color:var(--accent);">3.330.110 · 48,1%</div>
+              <div style="width:130px; text-align:right; font-size:15px; color:var(--accent); font-weight:700;">14.479 / post</div>
+            </div>
+
+            <div style="display:flex; align-items:center; gap:16px;">
+              <div style="width:160px; font-size:19px; font-weight:600; color:var(--ink);">Facebook</div>
+              <div style="flex:1;"><div class="barbar" style="height:34px;"><i style="width:56%; background:var(--ink);"></i></div></div>
+              <div style="width:150px; text-align:right; font-size:18px; font-weight:700; font-variant-numeric:tabular-nums;">1.863.428 · 26,9%</div>
+              <div style="width:130px; text-align:right; font-size:15px; color:var(--n-400);">458 / post</div>
+            </div>
+
+            <div style="display:flex; align-items:center; gap:16px;">
+              <div style="width:160px; font-size:19px; font-weight:600; color:var(--ink);">X / Twitter</div>
+              <div style="flex:1;"><div class="barbar" style="height:34px;"><i style="width:21%; background:var(--n-500);"></i></div></div>
+              <div style="width:150px; text-align:right; font-size:18px; font-weight:700; font-variant-numeric:tabular-nums; color:var(--n-500);">703.651 · 10,2%</div>
+              <div style="width:130px; text-align:right; font-size:15px; color:var(--n-400);">38 / post</div>
+            </div>
+
+            <div style="display:flex; align-items:center; gap:16px;">
+              <div style="width:160px; font-size:19px; font-weight:600; color:var(--ink);">YouTube</div>
+              <div style="flex:1;"><div class="barbar" style="height:34px;"><i style="width:16%; background:var(--n-500);"></i></div></div>
+              <div style="width:150px; text-align:right; font-size:18px; font-weight:700; font-variant-numeric:tabular-nums; color:var(--n-500);">522.568 · 7,5%</div>
+              <div style="width:130px; text-align:right; font-size:15px; color:var(--n-400);">349 / post</div>
+            </div>
+
+            <div style="display:flex; align-items:center; gap:16px;">
+              <div style="width:160px; font-size:19px; font-weight:600; color:var(--ink);">Instagram</div>
+              <div style="flex:1;"><div class="barbar" style="height:34px;"><i style="width:15%; background:var(--n-500);"></i></div></div>
+              <div style="width:150px; text-align:right; font-size:18px; font-weight:700; font-variant-numeric:tabular-nums; color:var(--n-500);">501.917 · 7,2%</div>
+              <div style="width:130px; text-align:right; font-size:15px; color:var(--n-400);">1.002 / post</div>
+            </div>
+
+            <div style="display:flex; align-items:center; gap:16px;">
+              <div style="width:160px; font-size:19px; color:var(--n-400);">Prensa + blogs</div>
+              <div style="flex:1;"><div class="barbar" style="height:34px;"><i style="width:0.5%; background:var(--n-300);"></i></div></div>
+              <div style="width:150px; text-align:right; font-size:18px; color:var(--n-400); font-variant-numeric:tabular-nums;">6.997 · 0,1%</div>
+              <div style="width:130px; text-align:right; font-size:15px; color:var(--n-400);">&lt;1 / post</div>
+            </div>
+          </div>
+
+          <!-- Lectura clave -->
+          <div style="margin-top:24px; padding:18px 20px; border-left:4px solid var(--accent); background:var(--n-50);">
+            <p style="font-size:19px; line-height:1.45; color:var(--ink);">
+              <strong>Inversión total entre volumen e interacción:</strong> TikTok aporta el 0,6% de las publicaciones y el 48,1% de las interacciones — 14.479 por video frente a 38 por tuit. Donde el motociclista produce contenido propio (TikTok, Facebook, YouTube), la interacción se multiplica. Ese es el terreno natural de MRM.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <footer class="slide-footer">
+      <span>04 · Cap 1 · Overview</span>
+      <span class="right">Moto Repuestos Monterrey · Monitoreo digital · May–Jun 2026</span>
+    </footer>
+  </div>
+</section>
+<section data-label="05 Composición y tono del contexto">
+  <div class="slide">
+    <header class="slide-header">
+      <div class="eyebrow">05 · Cap 1 · Overview</div>
+      <div class="crumb">
+        <span>5.1</span>
+        <span class="dot">·</span>
+        <b>Composición y tono del contexto</b>
+      </div>
+    </header>
+    <div class="frame" style="padding-top:44px; padding-bottom:150px; flex-direction:column; gap:36px;">
+
+      <!-- Título -->
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <p class="t-eyebrow">Tono de la conversación · clasificación léxica sobre el texto de cada publicación</p>
+        <h2 class="t-title" style="font-size:52px;">La nota roja pesa el 36,9% del corpus — pero donde habla el motociclista, el tono se invierte</h2>
+      </div>
+
+      <!-- Dos barras comparadas -->
+      <div style="display:flex; flex-direction:column; gap:20px;">
+        <div style="display:grid;grid-template-columns:330px 1fr;align-items:center;gap:24px;">
+          <div>
+            <p style="font-size:20px;font-weight:700;color:var(--ink);">Escucha social</p>
+            <p style="font-size:16px;color:var(--n-500);">38.305 publicaciones · prensa, X, Facebook, YouTube</p>
+          </div>
+          <div style="display:flex; height:72px; border:1px solid var(--n-200); overflow:hidden;">
+            <div style="background:var(--neg-fill); width:12.5%; display:flex; align-items:center; justify-content:center;"><span style="font-family:var(--font-display); font-weight:900; font-size:26px; color:#fff;">12,5%</span></div>
+            <div style="background:var(--neu-fill); width:78.3%; display:flex; align-items:center; justify-content:center;"><span style="font-family:var(--font-display); font-weight:900; font-size:30px; color:var(--ink);">78,3%</span></div>
+            <div style="background:var(--pos-fill); width:9.3%; display:flex; align-items:center; justify-content:center;"><span style="font-family:var(--font-display); font-weight:900; font-size:24px; color:#fff;">9,3%</span></div>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:330px 1fr;align-items:center;gap:24px;">
+          <div>
+            <p style="font-size:20px;font-weight:700;color:var(--accent);">TikTok</p>
+            <p style="font-size:16px;color:var(--n-500);">5.239 videos de la categoría · contenido del motociclista</p>
+          </div>
+          <div style="display:flex; height:72px; border:1px solid var(--n-200); overflow:hidden;">
+            <div style="background:var(--neg-fill); width:2.6%;"></div>
+            <div style="background:var(--neu-fill); width:87.2%; display:flex; align-items:center; justify-content:center;"><span style="font-family:var(--font-display); font-weight:900; font-size:30px; color:var(--ink);">87,2%</span></div>
+            <div style="background:var(--pos-fill); width:10.2%; display:flex; align-items:center; justify-content:center;"><span style="font-family:var(--font-display); font-weight:900; font-size:24px; color:#fff;">10,2%</span></div>
+          </div>
+        </div>
+        <div style="display:flex; gap:24px; align-items:center;">
+          <div style="display:flex; align-items:center; gap:8px;"><div style="width:16px; height:16px; background:var(--neg-fill);"></div><span style="font-size:17px; color:var(--n-500); font-weight:600;">Negativo (esc. social 2,6% en TikTok)</span></div>
+          <div style="display:flex; align-items:center; gap:8px;"><div style="width:16px; height:16px; background:var(--n-300);"></div><span style="font-size:17px; color:var(--n-500); font-weight:600;">Neutro</span></div>
+          <div style="display:flex; align-items:center; gap:8px;"><div style="width:16px; height:16px; background:var(--pos-fill);"></div><span style="font-size:17px; color:var(--n-500); font-weight:600;">Positivo</span></div>
+          <span style="font-size:15px; color:var(--n-400); font-style:italic; margin-left:16px;">Clasificación léxica automatizada y reproducible sobre título + contenido de cada publicación.</span>
+        </div>
+      </div>
+
+      <!-- Tres columnas de lectura -->
+      <div style="display:flex; gap:48px; flex:1; min-height:0;">
+
+        <div style="flex:1; display:flex; flex-direction:column; gap:12px; padding-top:20px; border-top:3px solid var(--neg-fill);">
+          <span style="font-weight:700; font-size:16px; letter-spacing:0.12em; text-transform:uppercase; color:var(--neg-fill);">Lo negativo es el encuadre noticioso</span>
+          <p style="font-size:20px; line-height:1.5; color:var(--n-600);">14.135 publicaciones (36,9% del corpus de escucha) son nota roja: accidentalidad vial (23,0%) y motocicleta como instrumento del crimen (13,9%). Medios y cuentas policiales producen este contenido — no el motociclista.</p>
+        </div>
+
+        <div style="width:1px; background:var(--n-100); flex-shrink:0;"></div>
+
+        <div style="flex:1; display:flex; flex-direction:column; gap:12px; padding-top:20px; border-top:3px solid var(--n-300);">
+          <span style="font-weight:700; font-size:16px; letter-spacing:0.12em; text-transform:uppercase; color:var(--n-500);">El neutro es informativo y transaccional</span>
+          <p style="font-size:20px; line-height:1.5; color:var(--n-600);">Comparativas de modelos, tutoriales, precios, trámites y cobertura de lanzamientos. Es el segmento donde ocurren las preguntas de compra — el terreno de mayor relevancia para MRM.</p>
+        </div>
+
+        <div style="width:1px; background:var(--n-100); flex-shrink:0;"></div>
+
+        <div style="flex:1; display:flex; flex-direction:column; gap:12px; padding-top:20px; border-top:3px solid var(--pos-fill);">
+          <span style="font-weight:700; font-size:16px; letter-spacing:0.12em; text-transform:uppercase; color:var(--pos-fill);">El positivo vive donde está el lifestyle</span>
+          <p style="font-size:20px; line-height:1.5; color:var(--n-600);">En TikTok lo negativo casi desaparece (2,6%) y el lifestyle biker domina (54,6% de los videos). Rutas, builds, lanzamientos y mantenimiento DIY: comunidad activa con la mayor interacción por pieza de todo el corpus.</p>
+        </div>
+
+      </div>
+
+    </div>
+    <footer class="slide-footer">
+      <span>05 · Cap 1 · Overview</span>
+      <span class="right">Moto Repuestos Monterrey · Monitoreo digital · May–Jun 2026</span>
+    </footer>
+  </div>
+</section>
+<section data-label="06 Top publicaciones">
+  <div class="slide">
+    <header class="slide-header">
+      <div class="eyebrow">06 · Cap 1 · Overview</div>
+      <div class="crumb">
+        <span>6.1</span>
+        <span class="dot">·</span>
+        <b>Top 10 publicaciones por interacciones</b>
+      </div>
+    </header>
+    <div class="frame" style="padding-top:28px; padding-bottom:140px; flex-direction:column; gap:18px;">
+
+      <!-- Título -->
+      <div style="display:flex; flex-direction:column; gap:8px;">
+        <p class="t-eyebrow">Publicaciones con más interacciones · 13 may – 11 jun 2026 · ambas bases</p>
+        <h2 class="t-title" style="font-size:42px;">Con TikTok integrado, el contenido del motociclista desplaza a los medios del ranking</h2>
+      </div>
+
+      <!-- Tabla top 10 -->
+      <div style="flex:1; min-height:0; overflow:hidden;">
+        <table class="tbl tight-tbl" style="font-size:16px; table-layout:fixed; width:100%;">
+          <colgroup>
+            <col style="width:46px;">
+            <col style="width:230px;">
+            <col style="width:120px;">
+            <col style="width:560px;">
+            <col style="width:200px;">
+            <col style="width:130px;">
+          </colgroup>
+          <thead>
+            <tr>
+              <th class="num">#</th>
+              <th>Autor</th>
+              <th>Plataforma</th>
+              <th>Contenido (síntesis)</th>
+              <th>Narrativa</th>
+              <th class="num">Interacciones</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="num strong">1</td>
+              <td class="strong">elheraldodemexico</td>
+              <td>TikTok</td>
+              <td style="overflow-wrap:anywhere;">Motociclista capta un extraño sonido en plena ruta; misterio viral que recorre redes (1 jun)</td>
+              <td><span class="pill--neu pill" style="font-size:13px;">Curiosidad viral</span></td>
+              <td class="num strong tabular accent-color">1.102.831</td>
+            </tr>
+            <tr>
+              <td class="num strong">2</td>
+              <td class="strong">luisgonze</td>
+              <td>TikTok</td>
+              <td style="overflow-wrap:anywhere;">"Si ven una cámara ni te dicen nada" — humor de motociclista sobre policías y fotomultas en CDMX (16 may)</td>
+              <td><span class="pill--neu pill" style="font-size:13px;">Humor / autoridad</span></td>
+              <td class="num tabular">478.725</td>
+            </tr>
+            <tr>
+              <td class="num strong">3</td>
+              <td class="strong">topxtreme1</td>
+              <td>TikTok</td>
+              <td style="overflow-wrap:anywhere;">Lanzamiento de la Italika Vort-X 500 "con ADN de Voge": motor bicilíndrico 500 cc (1 jun)</td>
+              <td><span class="pill--pos pill" style="font-size:13px;">Lanzamientos</span></td>
+              <td class="num tabular">262.636</td>
+            </tr>
+            <tr>
+              <td class="num strong">4</td>
+              <td class="strong">elmarlucswilsamsa</td>
+              <td>TikTok</td>
+              <td style="overflow-wrap:anywhere;">Motociclista se lleva un susto con el Ejército mexicano — clip de humor en ruta (3 jun)</td>
+              <td><span class="pill--neu pill" style="font-size:13px;">Humor biker</span></td>
+              <td class="num tabular">246.041</td>
+            </tr>
+            <tr>
+              <td class="num strong">5</td>
+              <td class="strong">red.royal17</td>
+              <td>TikTok</td>
+              <td style="overflow-wrap:anywhere;">Roadtrip en moto por el "México mágico" — video de ruta y paisaje (1 jun)</td>
+              <td><span class="pill--pos pill" style="font-size:13px;">Lifestyle / rutas</span></td>
+              <td class="num tabular">190.695</td>
+            </tr>
+            <tr>
+              <td class="num strong">6</td>
+              <td class="strong">mirandamawz</td>
+              <td>TikTok</td>
+              <td style="overflow-wrap:anywhere;">Motovlogger de Culiacán: "y todavía me apaga la cámara, qué impotencia" (29 may)</td>
+              <td><span class="pill--neu pill" style="font-size:13px;">Motovlog</span></td>
+              <td class="num tabular">134.113</td>
+            </tr>
+            <tr>
+              <td class="num strong">7</td>
+              <td class="strong">riviker</td>
+              <td>TikTok</td>
+              <td style="overflow-wrap:anywhere;">"Nueva Italika 300Z" — presentación del modelo por creador especializado, 214 mil seguidores (7 jun)</td>
+              <td><span class="pill--pos pill" style="font-size:13px;">Lanzamientos</span></td>
+              <td class="num tabular">121.172</td>
+            </tr>
+            <tr>
+              <td class="num strong">8</td>
+              <td class="strong">radioformulamx</td>
+              <td>Instagram</td>
+              <td style="overflow-wrap:anywhere;">"¡La picó pero no la ponchó!" — periquito captado desinflando la llanta de la moto de sus dueños (4 jun)</td>
+              <td><span class="pill--neu pill" style="font-size:13px;">Curiosidad viral</span></td>
+              <td class="num tabular">98.576</td>
+            </tr>
+            <tr>
+              <td class="num strong">9</td>
+              <td class="strong">Charly Galicia</td>
+              <td>YouTube</td>
+              <td style="overflow-wrap:anywhere;">"Devolví una cartera en la madrugada" — motovlog de repartidor, historia de honestidad (26 may)</td>
+              <td><span class="pill--pos pill" style="font-size:13px;">Motovlog / reparto</span></td>
+              <td class="num tabular">93.207</td>
+            </tr>
+            <tr>
+              <td class="num strong">10</td>
+              <td class="strong">Radio Fórmula</td>
+              <td>Facebook</td>
+              <td style="overflow-wrap:anywhere;">Denuncia de abuso de autoridad: policía de tránsito agrede a motociclista menor de edad (30 may)</td>
+              <td><span class="pill--neg pill" style="font-size:13px;">Abuso de autoridad</span></td>
+              <td class="num tabular">78.048</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Lectura -->
+      <div style="display:flex; gap:40px; align-items:flex-start;">
+        <div style="flex:1; padding:16px 20px; border-left:4px solid var(--accent); background:var(--n-50);">
+          <p style="font-size:18px; line-height:1.5; color:var(--ink);">
+            <strong>7 de 10 son TikTok y 9 de 10 no son nota roja.</strong> La accidentalidad y el crimen dominan el volumen de publicaciones, pero el ranking de interacciones lo encabezan curiosidad viral, humor, rutas y — clave para MRM — <strong>lanzamientos de moto (#3 y #7)</strong>. El motociclista premia con interacción el contenido de su propio mundo, no el del miedo.
+          </p>
+        </div>
+        <p style="font-size:15px; color:var(--n-400); font-style:italic; max-width:360px; line-height:1.5;">Valores exactos calculados sobre las bases. Interacciones TikTok = me gusta + comentarios + compartidos; resto de plataformas según métrica de engagement de la herramienta de escucha.</p>
+      </div>
+
+    </div>
+    <footer class="slide-footer">
+      <span>06 · Cap 1 · Overview</span>
+      <span class="right">Moto Repuestos Monterrey · Monitoreo digital · May–Jun 2026</span>
+    </footer>
+  </div>
+</section>
+<section data-label="07 Cap 1 · Temas centrales de la conversación">
+  <div class="slide dark">
+    <div class="divider">
+      <div class="top-row">
+        <span class="ch-eyebrow">Cap 1 · Overview</span>
+      </div>
+      <div>
+        <div class="ch-num" style="color:rgba(255,255,255,.08);position:absolute;right:96px;bottom:80px;font-size:420px;line-height:0.85;letter-spacing:-0.05em;pointer-events:none;">07</div>
+        <h2 class="ch-title">Temas centrales<br>de la conversación.</h2>
+        <p class="ch-desc">Ocho ejes temáticos estructuran el mes, clasificados por léxico sobre cada publicación. Los cuatro primeros son contexto de categoría y cierran aquí; los cuatro siguientes — los de consumo — se desarrollan en el resto del reporte.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section data-label="07.1 Temas centrales · contexto">
+  <div class="slide">
+    <header class="slide-header">
+      <div class="eyebrow">07 · Temas centrales de la conversación</div>
+      <div class="crumb">
+        <span>7.1</span>
+        <span class="dot">·</span>
+        <b>Ejes de contexto · cierran en este capítulo</b>
+      </div>
+    </header>
+    <div class="frame" style="padding-top:44px;padding-bottom:150px;">
+      <!-- título -->
+      <p class="t-eyebrow" style="margin-bottom:16px;">Clasificación temática del corpus de escucha (38.305 publicaciones)</p>
+      <h2 class="t-h2" style="margin-bottom:34px;">El contexto: nota roja y política dominan el volumen</h2>
+
+      <!-- grid 2×2 -->
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:30px 64px;flex:1;min-height:0;">
+
+        <!-- 1 -->
+        <div style="border-top:3px solid var(--ink);padding-top:18px;display:flex;flex-direction:column;gap:10px;">
+          <div style="display:flex;align-items:baseline;gap:16px;">
+            <span style="font-family:var(--font-display);font-weight:900;font-size:50px;line-height:0.9;letter-spacing:-0.03em;color:var(--accent);">01</span>
+            <span style="font-family:var(--font-display);font-weight:900;font-size:27px;line-height:1.05;letter-spacing:-0.01em;">Accidentalidad y muerte vial</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;margin-top:4px;">
+            <span style="background:var(--ink);color:var(--paper);font-size:14px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:4px 12px;border-radius:999px;">23,0% · 8.806 pubs</span>
+            <span class="pill pill--neg">Negativo · 704.383 int</span>
+          </div>
+          <p class="t-small" style="margin-top:6px;line-height:1.45;color:var(--n-600);">El eje de mayor volumen. Medios locales y páginas de nota roja documentan accidentes con motos en carreteras y zonas urbanas de toda la república. La moto aparece como vehículo de riesgo en el encuadre noticioso.</p>
+        </div>
+
+        <!-- 2 -->
+        <div style="border-top:3px solid var(--ink);padding-top:18px;display:flex;flex-direction:column;gap:10px;">
+          <div style="display:flex;align-items:baseline;gap:16px;">
+            <span style="font-family:var(--font-display);font-weight:900;font-size:50px;line-height:0.9;letter-spacing:-0.03em;color:var(--accent);">02</span>
+            <span style="font-family:var(--font-display);font-weight:900;font-size:27px;line-height:1.05;letter-spacing:-0.01em;">Motocicleta como instrumento del crimen</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;margin-top:4px;">
+            <span style="background:var(--ink);color:var(--paper);font-size:14px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:4px 12px;border-radius:999px;">13,9% · 5.329 pubs</span>
+            <span class="pill pill--neg">Negativo · 446.497 int</span>
+          </div>
+          <p class="t-small" style="margin-top:6px;line-height:1.45;color:var(--n-600);">Cuentas de seguridad, crónica policial y medios nacionales documentan asaltos, ejecuciones y fugas en moto. <span class="mono" style="font-size:16px;">"sujetos a bordo de una motocicleta dispararon"</span> es la construcción gramatical dominante del eje.</p>
+        </div>
+
+        <!-- 3 -->
+        <div style="border-top:3px solid var(--n-300);padding-top:18px;display:flex;flex-direction:column;gap:10px;">
+          <div style="display:flex;align-items:baseline;gap:16px;">
+            <span style="font-family:var(--font-display);font-weight:900;font-size:50px;line-height:0.9;letter-spacing:-0.03em;color:var(--n-400);">03</span>
+            <span style="font-family:var(--font-display);font-weight:900;font-size:27px;line-height:1.05;letter-spacing:-0.01em;">Abuso de autoridad y regularización</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;margin-top:4px;">
+            <span style="background:var(--n-700);color:var(--paper);font-size:14px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:4px 12px;border-radius:999px;">2,9% · 1.097 pubs</span>
+            <span class="pill pill--neg">Negativo · 199.765 int</span>
+          </div>
+          <p class="t-small" style="margin-top:6px;line-height:1.45;color:var(--n-600);">Multas arbitrarias, retenes y agresiones de tránsito generan indignación (el #10 del top de publicaciones pertenece a este eje, con 78.048 interacciones). El motociclista se percibe perseguido por el sistema, no protegido.</p>
+        </div>
+
+        <!-- 4 -->
+        <div style="border-top:3px solid var(--n-300);padding-top:18px;display:flex;flex-direction:column;gap:10px;">
+          <div style="display:flex;align-items:baseline;gap:16px;">
+            <span style="font-family:var(--font-display);font-weight:900;font-size:50px;line-height:0.9;letter-spacing:-0.03em;color:var(--n-400);">04</span>
+            <span style="font-family:var(--font-display);font-weight:900;font-size:27px;line-height:1.05;letter-spacing:-0.01em;">Olinia vs Italika y conflicto vial</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;margin-top:4px;">
+            <span style="background:var(--n-700);color:var(--paper);font-size:14px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:4px 12px;border-radius:999px;">3,8% · 1.457 pubs</span>
+            <span class="pill">Polarizado · 141.417 int</span>
+          </div>
+          <p class="t-small" style="margin-top:6px;line-height:1.45;color:var(--n-600);">La politización del transporte popular (Olinia vs Italika, 809 pubs) y el conflicto moto-auto en X (648 pubs) polarizan sin hablar de producto. Alto ruido, nula intención de compra.</p>
+        </div>
+
+      </div>
+
+      <p style="font-size:16px;color:var(--n-400);margin-top:22px;font-style:italic;">El 43,8% restante del corpus de escucha son menciones incidentales de "moto" en noticias generales y conversación sin eje temático claro. Estos cuatro ejes de contexto no vuelven a desarrollarse en el reporte.</p>
+    </div>
+    <footer class="slide-footer">
+      <span>07 · Temas centrales de la conversación</span>
+      <span class="right">artool.</span>
+    </footer>
+  </div>
+</section>
+<section data-label="07.2 Temas centrales · consumo">
+  <div class="slide">
+    <header class="slide-header">
+      <div class="eyebrow">07 · Temas centrales de la conversación</div>
+      <div class="crumb">
+        <span>7.2</span>
+        <span class="dot">·</span>
+        <b>Ejes de consumo · se desarrollan en el reporte</b>
+      </div>
+    </header>
+    <div class="frame" style="padding-top:44px;padding-bottom:150px;">
+      <p class="t-eyebrow" style="margin-bottom:16px;">Los ejes donde el motociclista es consumidor — y dónde viven</p>
+      <h2 class="t-h2" style="margin-bottom:34px;">Lifestyle, refacciones, trabajo y compra: el territorio de MRM</h2>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:30px 64px;flex:1;min-height:0;">
+
+        <!-- 5 -->
+        <div style="border-top:3px solid var(--pos-fill);padding-top:18px;display:flex;flex-direction:column;gap:10px;">
+          <div style="display:flex;align-items:baseline;gap:16px;">
+            <span style="font-family:var(--font-display);font-weight:900;font-size:50px;line-height:0.9;letter-spacing:-0.03em;color:var(--pos-fill);">05</span>
+            <span style="font-family:var(--font-display);font-weight:900;font-size:27px;line-height:1.05;letter-spacing:-0.01em;">Lifestyle biker: rutas, motovlogs y comunidad</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;margin-top:4px;">
+            <span style="background:var(--pos-fill);color:var(--paper);font-size:14px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:4px 12px;border-radius:999px;">4,2% esc. social · 54,6% TikTok</span>
+            <span class="pill pill--pos">Positivo</span>
+          </div>
+          <p class="t-small" style="margin-top:6px;line-height:1.45;color:var(--n-600);">1.621 publicaciones en escucha social (203.942 int) y 2.858 videos en TikTok (13.046.788 int). La moto como identidad: rutas, motovlogs, rodadas y humor de comunidad. Es el eje que más interacción genera de todo el corpus.</p>
+        </div>
+
+        <!-- 6 -->
+        <div style="border-top:3px solid var(--pos-fill);padding-top:18px;display:flex;flex-direction:column;gap:10px;">
+          <div style="display:flex;align-items:baseline;gap:16px;">
+            <span style="font-family:var(--font-display);font-weight:900;font-size:50px;line-height:0.9;letter-spacing:-0.03em;color:var(--pos-fill);">06</span>
+            <span style="font-family:var(--font-display);font-weight:900;font-size:27px;line-height:1.05;letter-spacing:-0.01em;">Refacciones, mantenimiento y customización</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;margin-top:4px;">
+            <span style="background:var(--pos-fill);color:var(--paper);font-size:14px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:4px 12px;border-radius:999px;">3,1% esc. social · 11,6% TikTok</span>
+            <span class="pill pill--pos">El eje MRM</span>
+          </div>
+          <p class="t-small" style="margin-top:6px;line-height:1.45;color:var(--n-600);">1.195 publicaciones en escucha social y 608 videos en TikTok (~3,0 M int sumando ambos ejes en esa red). Piezas, talleres, mantenimiento DIY y builds. Se desarrolla en detalle en el capítulo 2.</p>
+        </div>
+
+        <!-- 7 -->
+        <div style="border-top:3px solid var(--n-300);padding-top:18px;display:flex;flex-direction:column;gap:10px;">
+          <div style="display:flex;align-items:baseline;gap:16px;">
+            <span style="font-family:var(--font-display);font-weight:900;font-size:50px;line-height:0.9;letter-spacing:-0.03em;color:var(--n-400);">07</span>
+            <span style="font-family:var(--font-display);font-weight:900;font-size:27px;line-height:1.05;letter-spacing:-0.01em;">Motos de trabajo: reparto y delivery</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;margin-top:4px;">
+            <span style="background:var(--n-700);color:var(--paper);font-size:14px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:4px 12px;border-radius:999px;">2,0% · 761 pubs primarias</span>
+            <span class="pill pill--neu">Neutro · 257.546 int</span>
+          </div>
+          <p class="t-small" style="margin-top:6px;line-height:1.45;color:var(--n-600);">Contando toda mención, 1.316 publicaciones hablan de repartidores (304.938 int). Condición laboral, desgaste del vehículo y humor de oficio. Eje de altísima relevancia para refaccionarias por la frecuencia de recambio.</p>
+        </div>
+
+        <!-- 8 -->
+        <div style="border-top:3px solid var(--n-300);padding-top:18px;display:flex;flex-direction:column;gap:10px;">
+          <div style="display:flex;align-items:baseline;gap:16px;">
+            <span style="font-family:var(--font-display);font-weight:900;font-size:50px;line-height:0.9;letter-spacing:-0.03em;color:var(--n-400);">08</span>
+            <span style="font-family:var(--font-display);font-weight:900;font-size:27px;line-height:1.05;letter-spacing:-0.01em;">Compra, lanzamientos y modelos</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;margin-top:4px;">
+            <span style="background:var(--n-700);color:var(--paper);font-size:14px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:4px 12px;border-radius:999px;">1,8% esc. social · 4,5% TikTok</span>
+            <span class="pill pill--pos">Positivo</span>
+          </div>
+          <p class="t-small" style="margin-top:6px;line-height:1.45;color:var(--n-600);">688 publicaciones en escucha social y 234 videos en TikTok (2.401.078 int — el segundo eje con más interacción de esa red). Lanzamientos (Vort-X 500, 300Z), reviews, financiamiento y vendedores-creadores que venden motos por TikTok.</p>
+        </div>
+
+      </div>
+
+      <p style="font-size:16px;color:var(--n-400);margin-top:22px;font-style:italic;">Las rodadas y eventos (0,5% en escucha social) crecen a 8,9% en TikTok; la customización pasa de 0,4% a 4,8%. La conversación de consumo existe — pero vive en TikTok, no en la prensa.</p>
+    </div>
+    <footer class="slide-footer">
+      <span>07 · Temas centrales de la conversación</span>
+      <span class="right">artool.</span>
+    </footer>
+  </div>
+</section>
+<section data-label="08 Cap 2 · Temáticas de interés para MRM">
+  <div class="slide dark">
+    <div class="divider">
+      <div class="top-row">
+        <span class="ch-eyebrow">Cap 2 · Temáticas de interés</span>
+      </div>
+      <div>
+        <div style="font-family:var(--font-display);font-weight:900;font-size:420px;line-height:0.85;letter-spacing:-0.05em;color:rgba(255,255,255,.07);position:absolute;right:96px;bottom:80px;pointer-events:none;">08</div>
+        <h2 class="ch-title">Temáticas de<br>interés para MRM.</h2>
+        <p class="ch-desc">Lo que la conversación dice sobre refacciones, mantenimiento, customización y marcas — con el detalle de qué piezas se comentan, quién produce el contenido y qué contenidos lo ejemplifican.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section data-label="08.1 Cinco conversaciones que importan a MRM">
+  <div class="slide">
+    <header class="slide-header">
+      <div class="eyebrow">08 · Temáticas de interés para MRM</div>
+      <div class="crumb">
+        <span>8.1</span>
+        <span class="dot">·</span>
+        <b>Top 5 temáticas accionables</b>
+      </div>
+    </header>
+    <div class="frame" style="padding-top:28px;padding-bottom:72px;">
+      <p class="t-eyebrow" style="margin-bottom:8px;">Relevancia directa para refaccionaria · mayo–junio 2026 · cifras de ambas bases</p>
+      <h2 class="t-h2" style="margin-bottom:20px;font-size:44px;">Cinco conversaciones que importan a MRM</h2>
+
+      <!-- tabla extendida -->
+      <table class="tbl" style="font-size:17px;table-layout:fixed;width:100%;">
+        <colgroup>
+          <col style="width:44px;">
+          <col style="width:230px;">
+          <col style="width:170px;">
+          <col style="width:90px;">
+          <col style="width:auto;">
+          <col style="width:270px;">
+        </colgroup>
+        <thead>
+          <tr>
+            <th style="padding-left:0;">#</th>
+            <th>Temática</th>
+            <th class="num">Volumen medido</th>
+            <th>Tono</th>
+            <th>Descripción</th>
+            <th>Idea relevante para MRM</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="padding-left:0;font-family:var(--font-display);font-weight:900;font-size:24px;color:var(--accent);vertical-align:middle;">A</td>
+            <td class="strong" style="vertical-align:top;padding-top:10px;">Refacciones y mantenimiento</td>
+            <td class="num" style="vertical-align:top;padding-top:10px;font-weight:700;font-size:14px;line-height:1.4;">1.032 pubs esc. social<br>355 videos TikTok<br>2.072.012 int</td>
+            <td style="vertical-align:top;padding-top:10px;"><span class="pill pill--pos" style="font-size:13px;">Positivo</span></td>
+            <td style="vertical-align:top;padding-top:10px;font-size:15px;line-height:1.3;color:var(--n-600);">El género dominante es la "academia de mecánica" en TikTok y YouTube: tutoriales de piezas, trucos de diagnóstico y mantenimiento preventivo con decenas de miles de interacciones por video.</td>
+            <td style="vertical-align:top;padding-top:10px;font-size:14px;line-height:1.3;color:var(--n-500);">El usuario busca aprender a resolver él mismo. El contenido experto que nombra la pieza correcta es la puerta de entrada directa al cliente.</td>
+          </tr>
+          <tr>
+            <td style="padding-left:0;font-family:var(--font-display);font-weight:900;font-size:24px;color:var(--accent);vertical-align:middle;">B</td>
+            <td class="strong" style="vertical-align:top;padding-top:10px;">Marcas de moto y ecosistema de piezas</td>
+            <td class="num" style="vertical-align:top;padding-top:10px;font-weight:700;font-size:14px;line-height:1.4;">Italika: 2.363 menciones<br>12 marcas con presencia<br>en ambas bases</td>
+            <td style="vertical-align:top;padding-top:10px;"><span class="pill" style="font-size:13px;">Neutro</span></td>
+            <td style="vertical-align:top;padding-top:10px;font-size:15px;line-height:1.3;color:var(--n-600);">Italika domina la conversación de marca; Yamaha, Kawasaki, Bajaj/Pulsar, KTM y CFMoto compiten por el entusiasta en TikTok. La compatibilidad pieza-modelo es la pregunta recurrente.</td>
+            <td style="vertical-align:top;padding-top:10px;font-size:14px;line-height:1.3;color:var(--n-500);">El parque real conversado es de modelos populares (Italika, Pulsar, FT, Wave): exactamente el catálogo multi-marca de una refaccionaria.</td>
+          </tr>
+          <tr>
+            <td style="padding-left:0;font-family:var(--font-display);font-weight:900;font-size:24px;color:var(--accent);vertical-align:middle;">C</td>
+            <td class="strong" style="vertical-align:top;padding-top:10px;">Customización y builds</td>
+            <td class="num" style="vertical-align:top;padding-top:10px;font-weight:700;font-size:14px;line-height:1.4;">253 videos TikTok<br>(1.088.927 int)<br>163 pubs esc. social</td>
+            <td style="vertical-align:top;padding-top:10px;"><span class="pill pill--pos" style="font-size:13px;">Positivo</span></td>
+            <td style="vertical-align:top;padding-top:10px;font-size:15px;line-height:1.3;color:var(--n-600);">Vive casi exclusivamente en TikTok: cascos custom, Italikas modificadas, café racers, rines supermoto y accesorios de outfit. La estética del build es contenido de orgullo personal.</td>
+            <td style="vertical-align:top;padding-top:10px;font-size:14px;line-height:1.3;color:var(--n-500);">Cada build es una lista de compras: escape, LED, rines, pintura. Catálogo de personalización = conversación ya existente.</td>
+          </tr>
+          <tr>
+            <td style="padding-left:0;font-family:var(--font-display);font-weight:900;font-size:24px;color:var(--accent);vertical-align:middle;">D</td>
+            <td class="strong" style="vertical-align:top;padding-top:10px;">Motos de trabajo: reparto y desgaste</td>
+            <td class="num" style="vertical-align:top;padding-top:10px;font-weight:700;font-size:14px;line-height:1.4;">1.316 pubs esc. social<br>304.938 int<br>992 autores</td>
+            <td style="vertical-align:top;padding-top:10px;"><span class="pill pill--neu" style="font-size:13px;">Neutro</span></td>
+            <td style="vertical-align:top;padding-top:10px;font-size:15px;line-height:1.3;color:var(--n-600);">Repartidores de apps documentan su día a día: desgaste acelerado, ponchaduras en servicio, costo de mantener la herramienta de trabajo y humor de oficio.</td>
+            <td style="vertical-align:top;padding-top:10px;font-size:14px;line-height:1.3;color:var(--n-500);">Segmento de compra frecuente y urgente: "moto parada = día sin ingreso". Disponibilidad inmediata es el mensaje que conecta.</td>
+          </tr>
+          <tr style="border-bottom:0;">
+            <td style="padding-left:0;font-family:var(--font-display);font-weight:900;font-size:24px;color:var(--accent);vertical-align:middle;border-bottom:0;">E</td>
+            <td class="strong" style="vertical-align:top;padding-top:10px;border-bottom:0;">Compra, financiamiento y puntos de venta</td>
+            <td class="num" style="vertical-align:top;padding-top:10px;font-weight:700;font-size:14px;line-height:1.4;border-bottom:0;">688 pubs esc. social<br>234 videos TikTok<br>2.454.712 int</td>
+            <td style="vertical-align:top;padding-top:10px;border-bottom:0;"><span class="pill pill--pos" style="font-size:13px;">Positivo</span></td>
+            <td style="vertical-align:top;padding-top:10px;font-size:15px;line-height:1.3;color:var(--n-600);border-bottom:0;">Los lanzamientos (Vort-X 500: 262.636 int) y los vendedores-creadores que venden motos por TikTok ("$199 a la semana") prueban que la venta del sector ya ocurre en redes.</td>
+            <td style="vertical-align:top;padding-top:10px;font-size:14px;line-height:1.3;color:var(--n-500);border-bottom:0;">MRM no aparece mencionada en ninguna de las dos bases. El modelo vendedor-creador está validado por la competencia de motos — no por la de refacciones.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <footer class="slide-footer">
+      <span>08 · Temáticas de interés para MRM</span>
+      <span class="right">artool.</span>
+    </footer>
+  </div>
+</section>
+<section data-label="08.2 Refacciones más comentadas">
+  <div class="slide">
+    <header class="slide-header">
+      <div class="eyebrow">08 · Temáticas de interés para MRM</div>
+      <div class="crumb">
+        <span>8.2</span>
+        <span class="dot">·</span>
+        <b>Las refacciones más comentadas</b>
+      </div>
+    </header>
+    <div class="frame" style="padding-top:36px;padding-bottom:150px;flex-direction:column;gap:24px;">
+
+      <div style="display:flex; flex-direction:column; gap:8px;">
+        <p class="t-eyebrow">Menciones de cada tipo de pieza · ambas bases · 13 may – 11 jun (esc. social) + base TikTok completa</p>
+        <h2 class="t-title" style="font-size:46px;">Llantas, luces y aceite dominan el volumen; escape y carburación, la interacción</h2>
+      </div>
+
+      <div style="display:flex;gap:56px;flex:1;min-height:0;">
+
+        <!-- Ranking -->
+        <div style="flex:1.35;">
+          <table class="tbl tight-tbl" style="font-size:17px;width:100%;">
+            <thead>
+              <tr>
+                <th>Pieza / categoría</th>
+                <th class="num" style="width:110px;">Esc. social</th>
+                <th class="num" style="width:90px;">TikTok</th>
+                <th class="num" style="width:90px;">Total</th>
+                <th style="width:210px;padding-left:14px;">Peso</th>
+                <th class="num" style="width:130px;">Interacciones</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="strong">Llantas / neumáticos</td><td class="num tabular">210</td><td class="num tabular">54</td><td class="num tabular strong">264</td><td style="padding-left:14px;vertical-align:middle;"><div class="barbar" style="height:13px;"><i style="width:100%;background:var(--accent);"></i></div></td><td class="num tabular">268.779</td></tr>
+              <tr><td class="strong">Luces / LED / faros</td><td class="num tabular">143</td><td class="num tabular">28</td><td class="num tabular strong">171</td><td style="padding-left:14px;vertical-align:middle;"><div class="barbar" style="height:13px;"><i style="width:65%;background:var(--ink);"></i></div></td><td class="num tabular">92.917</td></tr>
+              <tr><td class="strong">Aceite / lubricantes</td><td class="num tabular">112</td><td class="num tabular">29</td><td class="num tabular strong">141</td><td style="padding-left:14px;vertical-align:middle;"><div class="barbar" style="height:13px;"><i style="width:53%;background:var(--ink);"></i></div></td><td class="num tabular">305.428</td></tr>
+              <tr><td class="strong">Escape / mofle</td><td class="num tabular">84</td><td class="num tabular">50</td><td class="num tabular strong">134</td><td style="padding-left:14px;vertical-align:middle;"><div class="barbar" style="height:13px;"><i style="width:51%;background:var(--ink);"></i></div></td><td class="num tabular strong">403.927</td></tr>
+              <tr><td class="strong">Frenos / balatas</td><td class="num tabular">92</td><td class="num tabular">30</td><td class="num tabular strong">122</td><td style="padding-left:14px;vertical-align:middle;"><div class="barbar" style="height:13px;"><i style="width:46%;background:var(--ink);"></i></div></td><td class="num tabular">153.608</td></tr>
+              <tr><td class="strong">Batería / eléctrico</td><td class="num tabular">108</td><td class="num tabular">6</td><td class="num tabular strong">114</td><td style="padding-left:14px;vertical-align:middle;"><div class="barbar" style="height:13px;"><i style="width:43%;background:var(--ink);"></i></div></td><td class="num tabular">40.497</td></tr>
+              <tr><td>Espejos / manubrio</td><td class="num tabular">81</td><td class="num tabular">13</td><td class="num tabular">94</td><td style="padding-left:14px;vertical-align:middle;"><div class="barbar" style="height:13px;"><i style="width:36%;background:var(--n-400);"></i></div></td><td class="num tabular">30.543</td></tr>
+              <tr><td>Cadena / kit de arrastre</td><td class="num tabular">42</td><td class="num tabular">17</td><td class="num tabular">59</td><td style="padding-left:14px;vertical-align:middle;"><div class="barbar" style="height:13px;"><i style="width:22%;background:var(--n-400);"></i></div></td><td class="num tabular">87.185</td></tr>
+              <tr><td>Suspensión / amortiguadores</td><td class="num tabular">34</td><td class="num tabular">23</td><td class="num tabular">57</td><td style="padding-left:14px;vertical-align:middle;"><div class="barbar" style="height:13px;"><i style="width:22%;background:var(--n-400);"></i></div></td><td class="num tabular">50.860</td></tr>
+              <tr><td>Rines / rayos</td><td class="num tabular">30</td><td class="num tabular">11</td><td class="num tabular">41</td><td style="padding-left:14px;vertical-align:middle;"><div class="barbar" style="height:13px;"><i style="width:16%;background:var(--n-400);"></i></div></td><td class="num tabular">60.826</td></tr>
+              <tr><td>Carburación / inyección</td><td class="num tabular">5</td><td class="num tabular">24</td><td class="num tabular">29</td><td style="padding-left:14px;vertical-align:middle;"><div class="barbar" style="height:13px;"><i style="width:11%;background:var(--n-400);"></i></div></td><td class="num tabular strong">304.365</td></tr>
+              <tr><td>Clutch / embrague</td><td class="num tabular">14</td><td class="num tabular">13</td><td class="num tabular">27</td><td style="padding-left:14px;vertical-align:middle;"><div class="barbar" style="height:13px;"><i style="width:10%;background:var(--n-400);"></i></div></td><td class="num tabular">80.117</td></tr>
+              <tr><td>Filtros (aire / aceite)</td><td class="num tabular">14</td><td class="num tabular">10</td><td class="num tabular">24</td><td style="padding-left:14px;vertical-align:middle;"><div class="barbar" style="height:13px;"><i style="width:9%;background:var(--n-400);"></i></div></td><td class="num tabular">142.240</td></tr>
+              <tr style="border-bottom:0;"><td style="border-bottom:0;">Bujías / afinación</td><td class="num tabular" style="border-bottom:0;">8</td><td class="num tabular" style="border-bottom:0;">6</td><td class="num tabular" style="border-bottom:0;">14</td><td style="padding-left:14px;vertical-align:middle;border-bottom:0;"><div class="barbar" style="height:13px;"><i style="width:5%;background:var(--n-400);"></i></div></td><td class="num tabular" style="border-bottom:0;">20.197</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Lecturas -->
+        <div style="flex:0.65;display:flex;flex-direction:column;gap:24px;">
+          <div style="border-top:3px solid var(--accent);padding-top:16px;">
+            <p style="font-family:var(--font-display);font-weight:900;font-size:24px;line-height:1.1;margin-bottom:10px;">El volumen está en la alta rotación</p>
+            <p style="font-size:18px;line-height:1.5;color:var(--n-600);">Llantas, luces, aceite, frenos y batería — las piezas de recambio frecuente — concentran el 63% de las menciones de pieza. Es la conversación del que mantiene su moto andando, no del que sueña con mejorarla.</p>
+          </div>
+          <div style="border-top:3px solid var(--ink);padding-top:16px;">
+            <p style="font-family:var(--font-display);font-weight:900;font-size:24px;line-height:1.1;margin-bottom:10px;">La interacción está en el rendimiento</p>
+            <p style="font-size:18px;line-height:1.5;color:var(--n-600);">Escape (403.927 int) y carburación/inyección (304.365 int con solo 29 menciones) son los temas que más interacción generan por pieza: sonido, potencia y diagnóstico — el territorio del entusiasta y del DIY en TikTok.</p>
+          </div>
+          <div style="border-top:3px solid var(--n-300);padding-top:16px;">
+            <p style="font-family:var(--font-display);font-weight:900;font-size:24px;line-height:1.1;margin-bottom:10px;">Nota de lectura</p>
+            <p style="font-size:17px;line-height:1.5;color:var(--n-500);">Las interacciones de llantas incluyen un viral de mascota (98.576 int). Aun descontándolo, la pieza lidera la conversación útil: ponchaduras en servicio, duración y precio.</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+    <footer class="slide-footer">
+      <span>08 · Temáticas de interés para MRM</span>
+      <span class="right">artool.</span>
+    </footer>
+  </div>
+</section>
+<section data-label="08.3 Qué se dice del mantenimiento">
+  <div class="slide">
+    <header class="slide-header">
+      <div class="eyebrow">08 · Temáticas de interés para MRM</div>
+      <div class="crumb">
+        <span>8.3</span>
+        <span class="dot">·</span>
+        <b>Qué se dice del mantenimiento</b>
+      </div>
+    </header>
+    <div class="frame" style="padding-top:36px;padding-bottom:150px;flex-direction:column;gap:26px;">
+
+      <div style="display:flex; flex-direction:column; gap:8px;">
+        <p class="t-eyebrow">La conversación de mantenimiento · dónde y cómo ocurre</p>
+        <h2 class="t-title" style="font-size:46px;">El motociclista quiere aprender a no depender del taller</h2>
+      </div>
+
+      <div style="display:flex;gap:56px;flex:1;min-height:0;">
+
+        <!-- Columna izquierda: las 3 claves -->
+        <div style="flex:1;display:flex;flex-direction:column;gap:22px;">
+          <div style="border-left:4px solid var(--accent);padding-left:20px;">
+            <p style="font-family:var(--font-display);font-weight:900;font-size:23px;margin-bottom:8px;">1 · El género "academia de mecánica" domina</p>
+            <p style="font-size:18px;line-height:1.5;color:var(--n-600);">Cuentas dedicadas a enseñar mecánica de motos (mecanimotos5, podermecanicoonline, tecnimotosacademy, motomaster.academy, arma_tu_moto2) producen los contenidos de mantenimiento con más interacciones de todo el corpus: tutoriales paso a paso, diagnóstico de fallas y cursos online como modelo de negocio.</p>
+          </div>
+          <div style="border-left:4px solid var(--accent);padding-left:20px;">
+            <p style="font-family:var(--font-display);font-weight:900;font-size:23px;margin-bottom:8px;">2 · El motor emocional: desconfianza y ahorro</p>
+            <p class="t-small" style="font-size:18px;line-height:1.5;color:var(--n-600);">El gancho recurrente es protegerse del taller: <span class="mono" style="font-size:15px;">"no dejes que te engañen"</span>, <span class="mono" style="font-size:15px;">"el truco que los mecánicos no quieren que sepas"</span>, <span class="mono" style="font-size:15px;">"¿cansado de pagar de más en el mecánico?"</span>. El mantenimiento DIY se vende como autonomía y defensa del bolsillo.</p>
+          </div>
+          <div style="border-left:4px solid var(--accent);padding-left:20px;">
+            <p style="font-family:var(--font-display);font-weight:900;font-size:23px;margin-bottom:8px;">3 · El miedo útil: el desgaste silencioso</p>
+            <p style="font-size:18px;line-height:1.5;color:var(--n-600);">Los contenidos más compartidos explotan el daño que no se ve: el filtro de aceite olvidado, el kit de arrastre engrasado sin limpiar, la mordaza sin revisar al cambiar balatas, no calentar el motor. Cada pieza de este relato es una refacción que se vende con su historia.</p>
+          </div>
+          <div style="padding:16px 20px;background:var(--n-50);border-left:4px solid var(--n-300);">
+            <p style="font-size:16px;line-height:1.5;color:var(--n-500);">En la base de escucha social, "taller" y "mecánico" aparecen sobre todo como locación de noticias — la conversación útil de mantenimiento vive en TikTok y YouTube, no en la prensa.</p>
+          </div>
+        </div>
+
+        <!-- Columna derecha: contenidos representativos -->
+        <div style="flex:1;display:flex;flex-direction:column;gap:0;">
+          <div style="padding-bottom:12px;border-bottom:1.5px solid var(--ink);margin-bottom:6px;">
+            <span style="font-family:var(--font-body);font-weight:700;font-size:15px;letter-spacing:0.12em;text-transform:uppercase;color:var(--n-500);">Contenidos representativos · TikTok · interacciones reales</span>
+          </div>
+          <table class="tbl" style="font-size:17px;">
+            <tbody>
+              <tr>
+                <td style="padding-left:0;line-height:1.4;"><b>"¿Ya sabes ajustar el acelerador de tu moto de esta forma?"</b><br><span style="color:var(--n-500);font-size:15px;">@mecanimotos5 · tutorial + curso online de 300 lecciones</span></td>
+                <td class="num tabular strong" style="width:110px;color:var(--accent);">99.836</td>
+              </tr>
+              <tr>
+                <td style="padding-left:0;line-height:1.4;"><b>"¿Tu moto pierde gasolina por el carburador? No dejes que te engañen"</b><br><span style="color:var(--n-500);font-size:15px;">@podermecanicoonline · truco de reparación casera</span></td>
+                <td class="num tabular strong" style="width:110px;">87.604</td>
+              </tr>
+              <tr>
+                <td style="padding-left:0;line-height:1.4;"><b>"Esta pieza puede arruinar tu motor y casi nadie sabe que existe"</b><br><span style="color:var(--n-500);font-size:15px;">@podermecanicoonline · el filtro tapado como desgaste invisible</span></td>
+                <td class="num tabular strong" style="width:110px;">85.753</td>
+              </tr>
+              <tr>
+                <td style="padding-left:0;line-height:1.4;"><b>"Cómo aumentar la potencia de tu moto"</b><br><span style="color:var(--n-500);font-size:15px;">@tecnimotosacademy · mantenimiento orientado a rendimiento</span></td>
+                <td class="num tabular strong" style="width:110px;">51.129</td>
+              </tr>
+              <tr>
+                <td style="padding-left:0;line-height:1.4;"><b>"Muchos cambian el aceite pero se olvidan de lo más importante: el filtro"</b><br><span style="color:var(--n-500);font-size:15px;">@motomaster.academy · error común como gancho educativo</span></td>
+                <td class="num tabular strong" style="width:110px;">22.287</td>
+              </tr>
+              <tr style="border-bottom:0;">
+                <td style="padding-left:0;line-height:1.4;border-bottom:0;"><b>"La suciedad actúa como una lija: desgasta cadena y piñones"</b><br><span style="color:var(--n-500);font-size:15px;">@mecanico_motero_ · limpieza del kit de arrastre paso a paso</span></td>
+                <td class="num tabular strong" style="width:110px;border-bottom:0;">23.198</td>
+              </tr>
+            </tbody>
+          </table>
+          <div style="margin-top:14px;padding:14px 18px;border-left:4px solid var(--accent);background:var(--n-50);">
+            <p style="font-size:17px;line-height:1.45;color:var(--ink);"><strong>Señal para MRM:</strong> ninguna refaccionaria aparece como protagonista de este género. Quien enseña, vende: las academias monetizan con cursos — MRM puede monetizar con la pieza.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <footer class="slide-footer">
+      <span>08 · Temáticas de interés para MRM</span>
+      <span class="right">artool.</span>
+    </footer>
+  </div>
+</section>
+<section data-label="08.4 Qué se dice de la customización">
+  <div class="slide">
+    <header class="slide-header">
+      <div class="eyebrow">08 · Temáticas de interés para MRM</div>
+      <div class="crumb">
+        <span>8.4</span>
+        <span class="dot">·</span>
+        <b>Qué se dice de la customización</b>
+      </div>
+    </header>
+    <div class="frame" style="padding-top:36px;padding-bottom:150px;flex-direction:column;gap:26px;">
+
+      <div style="display:flex; flex-direction:column; gap:8px;">
+        <p class="t-eyebrow">La conversación de customización · 253 videos primarios en TikTok (1.088.927 int) vs 163 publicaciones en escucha social</p>
+        <h2 class="t-title" style="font-size:46px;">El build como identidad: la customización vive en TikTok y es lista de compras</h2>
+      </div>
+
+      <div style="display:flex;gap:56px;flex:1;min-height:0;">
+
+        <!-- Columna izquierda -->
+        <div style="flex:1;display:flex;flex-direction:column;gap:22px;">
+          <div style="border-left:4px solid var(--accent);padding-left:20px;">
+            <p style="font-family:var(--font-display);font-weight:900;font-size:23px;margin-bottom:8px;">1 · Qué se customiza</p>
+            <p style="font-size:18px;line-height:1.5;color:var(--n-600);">Estética y sonido antes que mecánica: cascos personalizados, luces LED, vinil y pintura, escape, rines supermoto y accesorios de outfit (pecheras, protectores). Las motos protagonistas son las populares — Italika 250Z/FT, Vento, Pulsar — no las premium.</p>
+          </div>
+          <div style="border-left:4px solid var(--accent);padding-left:20px;">
+            <p style="font-family:var(--font-display);font-weight:900;font-size:23px;margin-bottom:8px;">2 · El orgullo del build propio</p>
+            <p style="font-size:18px;line-height:1.5;color:var(--n-600);">El formato ganador es el "antes y después" y el build por etapas (<span class="mono" style="font-size:15px;">"por el momento compraré lo esencial y después los accesorios"</span>). Customizar una Italika es un símbolo de comunidad — la propia escena se llama con humor "mortalika".</p>
+          </div>
+          <div style="border-left:4px solid var(--accent);padding-left:20px;">
+            <p style="font-family:var(--font-display);font-weight:900;font-size:23px;margin-bottom:8px;">3 · El contrapeso: escepticismo técnico</p>
+            <p class="t-small" style="font-size:18px;line-height:1.5;color:var(--n-600);">Existe un subgénero crítico: <span class="mono" style="font-size:15px;">"modificaciones que no sirven de nada"</span> (17.358 int) o <span class="mono" style="font-size:15px;">"el CDI racing daña tu motor"</span> (8.140 int). La comunidad castiga la pieza milagro y premia la modificación bien hecha — un argumento directo para la refacción de calidad.</p>
+          </div>
+        </div>
+
+        <!-- Columna derecha: contenidos representativos -->
+        <div style="flex:1;display:flex;flex-direction:column;gap:0;">
+          <div style="padding-bottom:12px;border-bottom:1.5px solid var(--ink);margin-bottom:6px;">
+            <span style="font-family:var(--font-body);font-weight:700;font-size:15px;letter-spacing:0.12em;text-transform:uppercase;color:var(--n-500);">Contenidos representativos · interacciones reales</span>
+          </div>
+          <table class="tbl" style="font-size:17px;">
+            <tbody>
+              <tr>
+                <td style="padding-left:0;line-height:1.4;"><b>"Casco extremo inspirado en carreras clandestinas… parece ilegal"</b><br><span style="color:var(--n-500);font-size:15px;">@customcasco_mx · personalización de cascos como producto</span></td>
+                <td class="num tabular strong" style="width:110px;color:var(--accent);">75.508</td>
+              </tr>
+              <tr>
+                <td style="padding-left:0;line-height:1.4;"><b>Italika 250Z modificada — "la mejor"</b><br><span style="color:var(--n-500);font-size:15px;">@jose_vg_14 · build deportivo sobre moto popular</span></td>
+                <td class="num tabular strong" style="width:110px;">37.665</td>
+              </tr>
+              <tr>
+                <td style="padding-left:0;line-height:1.4;"><b>"Completa tu outfit biker con esta pechera"</b><br><span style="color:var(--n-500);font-size:15px;">@astrobikermx · accesorio de protección como moda</span></td>
+                <td class="num tabular strong" style="width:110px;">35.887</td>
+              </tr>
+              <tr>
+                <td style="padding-left:0;line-height:1.4;"><b>"La DM200 tiene un potencial durísimo… rines supermoto, detalles stunt"</b><br><span style="color:var(--n-500);font-size:15px;">@shownarrative · inspiración de builds por modelo</span></td>
+                <td class="num tabular strong" style="width:110px;">25.985</td>
+              </tr>
+              <tr>
+                <td style="padding-left:0;line-height:1.4;"><b>"Probando accesorios biker de Temu"</b><br><span style="color:var(--n-500);font-size:15px;">@bike.knights · el low-cost importado ya compite por este gasto</span></td>
+                <td class="num tabular strong" style="width:110px;">24.642</td>
+              </tr>
+              <tr style="border-bottom:0;">
+                <td style="padding-left:0;line-height:1.4;border-bottom:0;"><b>Italika FT150 estilo café racer</b><br><span style="color:var(--n-500);font-size:15px;">@erickvalier · proyecto de build artesanal documentado</span></td>
+                <td class="num tabular strong" style="width:110px;border-bottom:0;">9.498</td>
+              </tr>
+            </tbody>
+          </table>
+          <div style="margin-top:14px;padding:14px 18px;border-left:4px solid var(--accent);background:var(--n-50);">
+            <p style="font-size:17px;line-height:1.45;color:var(--ink);"><strong>Señal para MRM:</strong> el gasto de customización ya existe y se está yendo a marketplaces y a Temu. Una refaccionaria con catálogo de personalización para modelos populares entra a una conversación que nadie capitaliza localmente.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <footer class="slide-footer">
+      <span>08 · Temáticas de interés para MRM</span>
+      <span class="right">artool.</span>
+    </footer>
+  </div>
+</section>
+<section data-label="08.5 Marcas y ecosistema de piezas">
+  <div class="slide">
+    <header class="slide-header">
+      <div class="eyebrow">08 · Temáticas de interés para MRM</div>
+      <div class="crumb">
+        <span>8.5</span>
+        <span class="dot">·</span>
+        <b>Marcas y ecosistema de piezas</b>
+      </div>
+    </header>
+    <div class="frame" style="padding-top:36px;padding-bottom:150px;flex-direction:column;gap:24px;">
+
+      <div style="display:flex; flex-direction:column; gap:8px;">
+        <p class="t-eyebrow">Menciones de marca calculadas en cada base</p>
+        <h2 class="t-title" style="font-size:46px;">Italika es la marca-conversación; el entusiasta de TikTok compara todo el mercado</h2>
+      </div>
+
+      <div style="display:flex;gap:56px;flex:1;min-height:0;">
+
+        <!-- Esc social -->
+        <div style="flex:1;display:flex;flex-direction:column;">
+          <div style="padding-bottom:12px;border-bottom:1.5px solid var(--ink);margin-bottom:0;">
+            <span style="font-family:var(--font-body);font-weight:700;font-size:15px;letter-spacing:0.12em;text-transform:uppercase;color:var(--n-500);">Escucha social · menciones / interacciones</span>
+          </div>
+          <table class="tbl" style="font-size:18px;">
+            <tbody>
+              <tr><td class="strong">Italika</td><td class="num tabular">2.004</td><td class="num tabular" style="color:var(--n-500);">120.138</td><td style="padding-left:14px;vertical-align:middle;width:200px;"><div class="barbar" style="height:13px;"><i style="width:100%;background:var(--accent);"></i></div></td></tr>
+              <tr><td class="strong">Honda</td><td class="num tabular">766</td><td class="num tabular" style="color:var(--n-500);">38.049</td><td style="padding-left:14px;vertical-align:middle;"><div class="barbar" style="height:13px;"><i style="width:38%;background:var(--ink);"></i></div></td></tr>
+              <tr><td>Vento</td><td class="num tabular">359</td><td class="num tabular" style="color:var(--n-500);">15.648</td><td style="padding-left:14px;vertical-align:middle;"><div class="barbar" style="height:13px;"><i style="width:18%;background:var(--ink);"></i></div></td></tr>
+              <tr><td>Yamaha</td><td class="num tabular">346</td><td class="num tabular" style="color:var(--n-500);">22.201</td><td style="padding-left:14px;vertical-align:middle;"><div class="barbar" style="height:13px;"><i style="width:17%;background:var(--ink);"></i></div></td></tr>
+              <tr><td>Bajaj / Pulsar</td><td class="num tabular">285</td><td class="num tabular" style="color:var(--n-500);">7.913</td><td style="padding-left:14px;vertical-align:middle;"><div class="barbar" style="height:13px;"><i style="width:14%;background:var(--ink);"></i></div></td></tr>
+              <tr><td>Suzuki</td><td class="num tabular">205</td><td class="num tabular" style="color:var(--n-500);">10.112</td><td style="padding-left:14px;vertical-align:middle;"><div class="barbar" style="height:13px;"><i style="width:10%;background:var(--ink);"></i></div></td></tr>
+              <tr style="border-bottom:0;"><td style="border-bottom:0;">Kawasaki</td><td class="num tabular" style="border-bottom:0;">92</td><td class="num tabular" style="border-bottom:0;color:var(--n-500);">17.291</td><td style="padding-left:14px;vertical-align:middle;border-bottom:0;"><div class="barbar" style="height:13px;"><i style="width:5%;background:var(--ink);"></i></div></td></tr>
+            </tbody>
+          </table>
+          <p style="font-size:15px;color:var(--n-400);font-style:italic;margin-top:10px;">La cifra de Italika está parcialmente inflada por el debate político Olinia vs Italika; aun descontándolo, lidera la conversación de marca.</p>
+        </div>
+
+        <!-- TikTok -->
+        <div style="width:1px;background:var(--n-100);flex-shrink:0;"></div>
+        <div style="flex:1;display:flex;flex-direction:column;">
+          <div style="padding-bottom:12px;border-bottom:1.5px solid var(--ink);margin-bottom:0;">
+            <span style="font-family:var(--font-body);font-weight:700;font-size:15px;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent);">TikTok · menciones / interacciones</span>
+          </div>
+          <table class="tbl" style="font-size:18px;">
+            <tbody>
+              <tr><td class="strong">Yamaha</td><td class="num tabular">370</td><td class="num tabular" style="color:var(--n-500);">2.143.255</td><td style="padding-left:14px;vertical-align:middle;width:200px;"><div class="barbar" style="height:13px;"><i style="width:100%;background:var(--ink);"></i></div></td></tr>
+              <tr><td class="strong">Italika</td><td class="num tabular">359</td><td class="num tabular strong" style="color:var(--accent);">2.723.326</td><td style="padding-left:14px;vertical-align:middle;"><div class="barbar" style="height:13px;"><i style="width:97%;background:var(--accent);"></i></div></td></tr>
+              <tr><td>Kawasaki</td><td class="num tabular">296</td><td class="num tabular" style="color:var(--n-500);">1.541.009</td><td style="padding-left:14px;vertical-align:middle;"><div class="barbar" style="height:13px;"><i style="width:80%;background:var(--ink);"></i></div></td></tr>
+              <tr><td>Bajaj / Pulsar</td><td class="num tabular">261</td><td class="num tabular" style="color:var(--n-500);">1.662.992</td><td style="padding-left:14px;vertical-align:middle;"><div class="barbar" style="height:13px;"><i style="width:71%;background:var(--ink);"></i></div></td></tr>
+              <tr><td>KTM</td><td class="num tabular">207</td><td class="num tabular" style="color:var(--n-500);">1.013.805</td><td style="padding-left:14px;vertical-align:middle;"><div class="barbar" style="height:13px;"><i style="width:56%;background:var(--ink);"></i></div></td></tr>
+              <tr><td>Suzuki</td><td class="num tabular">189</td><td class="num tabular" style="color:var(--n-500);">1.170.707</td><td style="padding-left:14px;vertical-align:middle;"><div class="barbar" style="height:13px;"><i style="width:51%;background:var(--ink);"></i></div></td></tr>
+              <tr><td>Honda</td><td class="num tabular">165</td><td class="num tabular" style="color:var(--n-500);">785.937</td><td style="padding-left:14px;vertical-align:middle;"><div class="barbar" style="height:13px;"><i style="width:45%;background:var(--ink);"></i></div></td></tr>
+              <tr style="border-bottom:0;"><td style="border-bottom:0;">CFMoto</td><td class="num tabular" style="border-bottom:0;">160</td><td class="num tabular" style="border-bottom:0;color:var(--n-500);">1.517.911</td><td style="padding-left:14px;vertical-align:middle;border-bottom:0;"><div class="barbar" style="height:13px;"><i style="width:43%;background:var(--ink);"></i></div></td></tr>
+            </tbody>
+          </table>
+          <p style="font-size:15px;color:var(--n-400);font-style:italic;margin-top:10px;">Base TikTok completa (5.239 videos). Italika logra la mayor interacción absoluta; KTM y CFMoto — casi invisibles en prensa — son protagonistas del entusiasta.</p>
+        </div>
+
+      </div>
+
+      <!-- Lectura -->
+      <div style="padding:16px 20px;border-left:4px solid var(--accent);background:var(--n-50);">
+        <p style="font-size:18px;line-height:1.5;color:var(--ink);">
+          <strong>Implicancia para MRM:</strong> el parque conversado es multi-marca y de gama popular-media. La pregunta operativa del usuario es compatibilidad ("¿le queda a mi FT150 / Pulsar / 250Z?") y la respuesta de disponibilidad por marca-modelo es el contenido con demanda probada que hoy nadie responde a escala.
+        </p>
+      </div>
+
+    </div>
+    <footer class="slide-footer">
+      <span>08 · Temáticas de interés para MRM</span>
+      <span class="right">artool.</span>
+    </footer>
+  </div>
+</section>
+<section data-label="09 Cap 2 · Sentiment por temática de interés">
+  <div class="slide dark">
+    <div class="divider">
+      <div class="top-row">
+        <span class="ch-eyebrow">Cap 2 · Sentiment por temática</span>
+      </div>
+      <div>
+        <div style="font-family:var(--font-display);font-weight:900;font-size:420px;line-height:0.85;letter-spacing:-0.05em;color:rgba(255,255,255,.07);position:absolute;right:96px;bottom:80px;pointer-events:none;">09</div>
+        <h2 class="ch-title">Tono de cada temática<br>— y qué hay detrás<br>de cada polo.</h2>
+        <p class="ch-desc">Distribución de tono calculada con clasificación léxica sobre cada publicación de las temáticas MRM, en ambas bases. Y lo más importante: qué dice exactamente la conversación negativa y la positiva en cada una.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section data-label="09.1 Sentiment comparativo · temáticas MRM">
+  <div class="slide">
+    <header class="slide-header">
+      <div class="eyebrow">09 · Sentiment por temática de interés</div>
+      <div class="crumb">
+        <span>9.1</span>
+        <span class="dot">·</span>
+        <b>Distribución de tono por temática y base</b>
+      </div>
+    </header>
+    <div class="frame" style="padding-top:40px;padding-bottom:150px;gap:0;">
+      <p class="t-eyebrow" style="margin-bottom:10px;">Clasificación léxica reproducible · se excluye la mención incidental en nota roja</p>
+      <h2 class="t-h2" style="margin-bottom:30px;">El tono mejora donde el motociclista produce el contenido</h2>
+
+      <!-- leyenda -->
+      <div style="display:flex;gap:28px;align-items:center;margin-bottom:18px;">
+        <div style="display:flex;align-items:center;gap:8px;"><div style="width:18px;height:18px;background:#B5251D;border-radius:2px;"></div><span style="font-size:17px;font-weight:600;color:var(--n-600);">Negativo</span></div>
+        <div style="display:flex;align-items:center;gap:8px;"><div style="width:18px;height:18px;background:var(--n-200);border-radius:2px;"></div><span style="font-size:17px;font-weight:600;color:var(--n-600);">Neutro</span></div>
+        <div style="display:flex;align-items:center;gap:8px;"><div style="width:18px;height:18px;background:#1B9E4B;border-radius:2px;"></div><span style="font-size:17px;font-weight:600;color:var(--n-600);">Positivo</span></div>
+        <span style="margin-left:auto;font-size:16px;color:var(--n-400);font-style:italic;">Cada barra indica su base y n exacto</span>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:18px;flex:1;min-height:0;">
+
+        <!-- A refacciones esc -->
+        <div style="display:grid;grid-template-columns:380px 1fr;align-items:center;gap:20px;">
+          <div>
+            <span style="font-family:var(--font-display);font-weight:900;font-size:20px;color:var(--accent);">A</span>
+            <span style="font-size:19px;font-weight:700;color:var(--ink);margin-left:10px;">Refacciones y mantenimiento</span>
+            <span style="display:block;font-size:15px;color:var(--n-500);margin-left:30px;">Escucha social · n = 1.157</span>
+          </div>
+          <div style="height:46px;display:flex;overflow:hidden;border:1px solid var(--n-200);">
+            <div style="background:#B5251D;width:18.3%;display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:15px;">18,3%</div>
+            <div style="background:var(--n-200);width:67.4%;display:flex;align-items:center;justify-content:center;color:var(--ink);font-weight:700;font-size:16px;">67,4%</div>
+            <div style="background:#1B9E4B;width:14.3%;display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:15px;">14,3%</div>
+          </div>
+        </div>
+        <!-- A refacciones TT -->
+        <div style="display:grid;grid-template-columns:380px 1fr;align-items:center;gap:20px;">
+          <div>
+            <span style="display:block;font-size:15px;color:var(--accent);margin-left:30px;font-weight:700;">TikTok · n = 365</span>
+          </div>
+          <div style="height:46px;display:flex;overflow:hidden;border:1px solid var(--n-200);">
+            <div style="background:#B5251D;width:10.1%;display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:14px;">10,1%</div>
+            <div style="background:var(--n-200);width:63.3%;display:flex;align-items:center;justify-content:center;color:var(--ink);font-weight:700;font-size:16px;">63,3%</div>
+            <div style="background:#1B9E4B;width:26.6%;display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:16px;">26,6%</div>
+          </div>
+        </div>
+
+        <div class="hr"></div>
+
+        <!-- B custom esc -->
+        <div style="display:grid;grid-template-columns:380px 1fr;align-items:center;gap:20px;">
+          <div>
+            <span style="font-family:var(--font-display);font-weight:900;font-size:20px;color:var(--accent);">B</span>
+            <span style="font-size:19px;font-weight:700;color:var(--ink);margin-left:10px;">Customización y builds</span>
+            <span style="display:block;font-size:15px;color:var(--n-500);margin-left:30px;">Escucha social · n = 246</span>
+          </div>
+          <div style="height:46px;display:flex;overflow:hidden;border:1px solid var(--n-200);">
+            <div style="background:#B5251D;width:6.5%;display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:13px;">6,5%</div>
+            <div style="background:var(--n-200);width:77.2%;display:flex;align-items:center;justify-content:center;color:var(--ink);font-weight:700;font-size:16px;">77,2%</div>
+            <div style="background:#1B9E4B;width:16.3%;display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:15px;">16,3%</div>
+          </div>
+        </div>
+        <!-- B custom TT -->
+        <div style="display:grid;grid-template-columns:380px 1fr;align-items:center;gap:20px;">
+          <div>
+            <span style="display:block;font-size:15px;color:var(--accent);margin-left:30px;font-weight:700;">TikTok · n = 344</span>
+          </div>
+          <div style="height:46px;display:flex;overflow:hidden;border:1px solid var(--n-200);">
+            <div style="background:#B5251D;width:2.6%;"></div>
+            <div style="background:var(--n-200);width:79.4%;display:flex;align-items:center;justify-content:center;color:var(--ink);font-weight:700;font-size:16px;">79,4%</div>
+            <div style="background:#1B9E4B;width:18%;display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:15px;">18,0%</div>
+          </div>
+        </div>
+
+        <div class="hr"></div>
+
+        <!-- C compra esc -->
+        <div style="display:grid;grid-template-columns:380px 1fr;align-items:center;gap:20px;">
+          <div>
+            <span style="font-family:var(--font-display);font-weight:900;font-size:20px;color:var(--accent);">C</span>
+            <span style="font-size:19px;font-weight:700;color:var(--ink);margin-left:10px;">Compra, marcas y modelos</span>
+            <span style="display:block;font-size:15px;color:var(--n-500);margin-left:30px;">Escucha social · n = 861</span>
+          </div>
+          <div style="height:46px;display:flex;overflow:hidden;border:1px solid var(--n-200);">
+            <div style="background:#B5251D;width:5.2%;display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:13px;">5,2%</div>
+            <div style="background:var(--n-200);width:70.4%;display:flex;align-items:center;justify-content:center;color:var(--ink);font-weight:700;font-size:16px;">70,4%</div>
+            <div style="background:#1B9E4B;width:24.4%;display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:15px;">24,4%</div>
+          </div>
+        </div>
+        <!-- C compra TT -->
+        <div style="display:grid;grid-template-columns:380px 1fr;align-items:center;gap:20px;">
+          <div>
+            <span style="display:block;font-size:15px;color:var(--accent);margin-left:30px;font-weight:700;">TikTok · n = 284</span>
+          </div>
+          <div style="height:46px;display:flex;overflow:hidden;border:1px solid var(--n-200);">
+            <div style="background:#B5251D;width:7.4%;display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:13px;">7,4%</div>
+            <div style="background:var(--n-200);width:59.2%;display:flex;align-items:center;justify-content:center;color:var(--ink);font-weight:700;font-size:16px;">59,2%</div>
+            <div style="background:#1B9E4B;width:33.4%;display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:16px;">33,5%</div>
+          </div>
+        </div>
+
+      </div>
+
+      <p style="font-size:16px;color:var(--n-400);margin-top:16px;font-style:italic;">En las tres temáticas, el polo positivo crece al pasar de la escucha social (donde el contexto es noticioso) a TikTok (donde el contenido lo produce el propio motociclista). Las dos láminas siguientes explican qué dice cada polo.</p>
+    </div>
+    <footer class="slide-footer">
+      <span>09 · Sentiment por temática de interés</span>
+      <span class="right">artool.</span>
+    </footer>
+  </div>
+</section>
+<section data-label="09.2 El polo negativo explicado">
+  <div class="slide">
+    <header class="slide-header">
+      <div class="eyebrow">09 · Sentiment por temática de interés</div>
+      <div class="crumb">
+        <span>9.2</span>
+        <span class="dot">·</span>
+        <b>Qué dice exactamente el polo negativo</b>
+      </div>
+    </header>
+    <div class="frame" style="padding-top:36px;padding-bottom:150px;flex-direction:column;gap:24px;">
+
+      <div style="display:flex; flex-direction:column; gap:8px;">
+        <p class="t-eyebrow">Lectura cualitativa de las publicaciones clasificadas negativas en cada temática</p>
+        <h2 class="t-title" style="font-size:46px;"><span class="neg-color">Lo negativo:</span> desconfianza, desgaste invisible y pieza chafa</h2>
+      </div>
+
+      <div style="display:flex; gap:48px; flex:1; min-height:0;">
+
+        <!-- Refacciones -->
+        <div style="flex:1; display:flex; flex-direction:column; gap:14px; padding-top:18px; border-top:3px solid var(--neg-fill);">
+          <span style="font-weight:700; font-size:16px; letter-spacing:0.12em; text-transform:uppercase; color:var(--neg-fill);">A · Refacciones y mantenimiento</span>
+          <ul style="font-size:18px;line-height:1.5;color:var(--n-600);padding-left:22px;display:flex;flex-direction:column;gap:10px;">
+            <li><b>Desconfianza al taller:</b> el mecánico que cobra de más o "engaña" es el antagonista recurrente del género tutorial.</li>
+            <li><b>El desgaste silencioso:</b> miedo a la pieza que falla sin avisar — filtros tapados, kit de arrastre sucio, frenos mal montados.</li>
+            <li><b>Disponibilidad y abandono:</b> modelos descontinuados dejan al usuario sin refacciones (caso Italika VX250: <span class="mono" style="font-size:14px;">"la abandonaron muy rápido"</span>, 46.258 int).</li>
+            <li><b>El costo de mantener:</b> para el que vive de la moto, el mantenimiento se percibe como carga, no como elección.</li>
+          </ul>
+        </div>
+
+        <div style="width:1px; background:var(--n-100); flex-shrink:0;"></div>
+
+        <!-- Custom -->
+        <div style="flex:1; display:flex; flex-direction:column; gap:14px; padding-top:18px; border-top:3px solid var(--neg-fill);">
+          <span style="font-weight:700; font-size:16px; letter-spacing:0.12em; text-transform:uppercase; color:var(--neg-fill);">B · Customización</span>
+          <ul style="font-size:18px;line-height:1.5;color:var(--n-600);padding-left:22px;display:flex;flex-direction:column;gap:10px;">
+            <li><b>La modificación inútil:</b> <span class="mono" style="font-size:14px;">"modificaciones que no sirven de nada"</span> (17.358 int) — la comunidad denuncia el gasto sin retorno.</li>
+            <li><b>La pieza que daña:</b> componentes "racing" de dudosa calidad (<span class="mono" style="font-size:14px;">"el CDI racing daña tu motor"</span>, 8.140 int).</li>
+            <li><b>El accesorio chafa:</b> imitaciones y low-cost que decepcionan; existe hasta el género de "desinstalar lo chafa" (alarmas, alarmas GPS).</li>
+            <li><b>El estigma legal:</b> en prensa, "moto modificada" aparece asociada a alteraciones e ilegalidad — el único encuadre negativo externo.</li>
+          </ul>
+        </div>
+
+        <div style="width:1px; background:var(--n-100); flex-shrink:0;"></div>
+
+        <!-- Compra/marcas -->
+        <div style="flex:1; display:flex; flex-direction:column; gap:14px; padding-top:18px; border-top:3px solid var(--neg-fill);">
+          <span style="font-weight:700; font-size:16px; letter-spacing:0.12em; text-transform:uppercase; color:var(--neg-fill);">C · Compra, marcas y modelos</span>
+          <ul style="font-size:18px;line-height:1.5;color:var(--n-600);padding-left:22px;display:flex;flex-direction:column;gap:10px;">
+            <li><b>El precio y el crédito:</b> enganches, intereses y "la cuesta de enero" como barrera; desconfianza a financiamientos que encarecen.</li>
+            <li><b>Calidad de origen en debate:</b> la discusión sobre marcas chinas y ensamblaje importado (alimentada por el caso Olinia/Italika) permea la percepción de calidad.</li>
+            <li><b>Defectos de agencia:</b> casos de moto nueva con fallas (<span class="mono" style="font-size:14px;">"la saqué de agencia y tiene varios problemas"</span>) erosionan la confianza en el canal oficial.</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div style="padding:16px 20px;border-left:4px solid var(--neg-fill);background:var(--n-50);">
+        <p style="font-size:18px;line-height:1.5;color:var(--ink);"><strong>Lo que el polo negativo le dice a MRM:</strong> ninguna de estas quejas es contra las refaccionarias — son contra el engaño, la mala pieza y la falta de disponibilidad. Cada dolor es un mensaje de marca disponible: pieza original, asesoría honesta y stock para modelos populares y descontinuados.</p>
+      </div>
+
+    </div>
+    <footer class="slide-footer">
+      <span>09 · Sentiment por temática de interés</span>
+      <span class="right">artool.</span>
+    </footer>
+  </div>
+</section>
+<section data-label="09.3 El polo positivo explicado">
+  <div class="slide">
+    <header class="slide-header">
+      <div class="eyebrow">09 · Sentiment por temática de interés</div>
+      <div class="crumb">
+        <span>9.3</span>
+        <span class="dot">·</span>
+        <b>Qué dice exactamente el polo positivo</b>
+      </div>
+    </header>
+    <div class="frame" style="padding-top:36px;padding-bottom:150px;flex-direction:column;gap:24px;">
+
+      <div style="display:flex; flex-direction:column; gap:8px;">
+        <p class="t-eyebrow">Lectura cualitativa de las publicaciones clasificadas positivas en cada temática</p>
+        <h2 class="t-title" style="font-size:46px;"><span class="pos-color">Lo positivo:</span> autonomía, orgullo de build y estreno celebrado</h2>
+      </div>
+
+      <div style="display:flex; gap:48px; flex:1; min-height:0;">
+
+        <!-- Refacciones -->
+        <div style="flex:1; display:flex; flex-direction:column; gap:14px; padding-top:18px; border-top:3px solid var(--pos-fill);">
+          <span style="font-weight:700; font-size:16px; letter-spacing:0.12em; text-transform:uppercase; color:var(--pos-fill);">A · Refacciones y mantenimiento</span>
+          <ul style="font-size:18px;line-height:1.5;color:var(--n-600);padding-left:22px;display:flex;flex-direction:column;gap:10px;">
+            <li><b>El empoderamiento DIY:</b> aprender a reparar la propia moto se celebra como logro — cursos, clases gratis y "toma el control" (los 6 contenidos top del eje superan 20.000 int cada uno).</li>
+            <li><b>Ahorro con resultado:</b> el truco que evita comprar pieza nueva o pagar mano de obra es el contenido más compartido del género.</li>
+            <li><b>Durabilidad comprobada:</b> rendimiento y vida útil como motivo de orgullo (<span class="mono" style="font-size:14px;">"durabilidad Honda y ahorro inteligente: 67 km/l"</span>).</li>
+            <li><b>El upgrade que se nota:</b> más potencia, mejor frenado, luz LED — la mejora medible entusiasma.</li>
+          </ul>
+        </div>
+
+        <div style="width:1px; background:var(--n-100); flex-shrink:0;"></div>
+
+        <!-- Custom -->
+        <div style="flex:1; display:flex; flex-direction:column; gap:14px; padding-top:18px; border-top:3px solid var(--pos-fill);">
+          <span style="font-weight:700; font-size:16px; letter-spacing:0.12em; text-transform:uppercase; color:var(--pos-fill);">B · Customización</span>
+          <ul style="font-size:18px;line-height:1.5;color:var(--n-600);padding-left:22px;display:flex;flex-direction:column;gap:10px;">
+            <li><b>El build como identidad:</b> mostrar la moto transformada — 250Z deportiva, FT150 café racer — es contenido de orgullo personal que la comunidad celebra.</li>
+            <li><b>La estética que voltea miradas:</b> cascos custom, pintura, LED y rines: <span class="mono" style="font-size:14px;">"que todos volteen a verla en la calle"</span>.</li>
+            <li><b>El accesorio como outfit:</b> la protección (pecheras, guantes) se integra a la moda biker — se compra por estilo, no solo por seguridad.</li>
+            <li><b>El proyecto por etapas:</b> "primero lo esencial, después los accesorios" — el build se planifica y presupuesta en público.</li>
+          </ul>
+        </div>
+
+        <div style="width:1px; background:var(--n-100); flex-shrink:0;"></div>
+
+        <!-- Compra/marcas -->
+        <div style="flex:1; display:flex; flex-direction:column; gap:14px; padding-top:18px; border-top:3px solid var(--pos-fill);">
+          <span style="font-weight:700; font-size:16px; letter-spacing:0.12em; text-transform:uppercase; color:var(--pos-fill);">C · Compra, marcas y modelos</span>
+          <ul style="font-size:18px;line-height:1.5;color:var(--n-600);padding-left:22px;display:flex;flex-direction:column;gap:10px;">
+            <li><b>El lanzamiento como evento:</b> la Vort-X 500 (262.636 int) y la 300Z (121.172 int) muestran que la novedad de producto es celebrada masivamente.</li>
+            <li><b>La accesibilidad festejada:</b> <span class="mono" style="font-size:14px;">"motos buenas, bonitas y baratas"</span>, pagos semanales desde $199 — el acceso al producto genera entusiasmo genuino.</li>
+            <li><b>El estreno como rito:</b> las entregas en agencia documentadas en video (vendedores-creadores de CFMoto, Vento, Bajaj) convierten cada venta en contenido aspiracional.</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div style="padding:16px 20px;border-left:4px solid var(--pos-fill);background:var(--n-50);">
+        <p style="font-size:18px;line-height:1.5;color:var(--ink);"><strong>Lo que el polo positivo le dice a MRM:</strong> la emoción del sector está en aprender, mejorar y estrenar. Una refaccionaria puede ser protagonista de los tres momentos: la pieza con tutorial, el catálogo de upgrade y la disponibilidad celebrable ("llegó hoy").</p>
+      </div>
+
+    </div>
+    <footer class="slide-footer">
+      <span>09 · Sentiment por temática de interés</span>
+      <span class="right">artool.</span>
+    </footer>
+  </div>
+</section>
+<section data-label="10 Cap 3 · Perfil del motociclista digital — Divider">
+  <div class="slide dark">
+    <div class="divider">
+      <div class="top-row">
+        <span class="ch-eyebrow">Cap 3 · Perfil del motociclista digital</span>
+      </div>
+      <div>
+        <div class="ch-num" style="color:rgba(255,255,255,.10);">10</div>
+        <div class="ch-title">Perfil del<br>motociclista<br>digital.</div>
+        <p class="ch-desc">Tipologías de usuario observadas en ambas bases: cómo se comportan, qué lenguaje usan, qué marcas y piezas mencionan, y con qué contenidos interactúan. Con zoom a cada perfil y su match con MRM.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section data-label="10.1 Cap 3 · Metodología del perfil">
+  <div class="slide">
+    <header class="slide-header">
+      <div class="eyebrow">10 · Cap 3 · Perfil del motociclista digital</div>
+      <div class="crumb"><span>10.1</span><span class="dot">·</span><b>Metodología</b></div>
+    </header>
+    <div class="frame" style="justify-content:center;">
+      <div class="row" style="gap:96px;align-items:flex-start;">
+
+        <!-- Izquierda: principio -->
+        <div class="col fill" style="gap:24px;border-right:1px solid var(--n-100);padding-right:96px;">
+          <p class="t-eyebrow" style="color:var(--accent);">Principio metodológico</p>
+          <p class="t-h3" style="margin-top:8px;">Tipificación por conducta observable</p>
+          <p class="t-body t-body--muted" style="margin-top:16px;">Cada publicación de ambas bases se clasificó según señales observables de la conducta de su autor — lo que publica, dónde lo publica y cómo interactúa su audiencia. Las tipologías agrupan patrones de conducta consistentes y todas sus cifras se calculan directamente sobre el corpus.</p>
+        </div>
+
+        <!-- Derecha: señales -->
+        <div class="col fill" style="gap:24px;">
+          <p class="t-eyebrow" style="color:var(--n-500);">Señales utilizadas</p>
+          <p class="t-h3" style="margin-top:8px;">Cuatro familias de evidencia</p>
+          <p class="t-body t-body--muted" style="margin-top:16px;">
+            <span style="display:block;margin-left:24px;line-height:1.8;">
+              · <b>Fuente / plataforma</b> donde publica el autor<br>
+              · <b>Lenguaje y léxico</b> empleado en el contenido<br>
+              · <b>Tipo de contenido</b> que genera (tutorial, ruta, denuncia, humor, venta, noticia)<br>
+              · <b>Métricas de autor y engagement</b>: volumen publicado, interacción acumulada y, en TikTok, seguidores del autor
+            </span>
+          </p>
+        </div>
+
+      </div>
+    </div>
+    <footer class="slide-footer">
+      <span>10 · Cap 3 · Perfil del motociclista digital</span>
+      <span class="right"><span style="font-size:18px;font-weight:700;letter-spacing:0.08em;color:var(--n-400);">artool.</span></span>
+    </footer>
+  </div>
+</section>
+<section data-label="10.2 Cap 3 · Mapa de tipologías de usuario">
+  <div class="slide">
+    <header class="slide-header">
+      <div class="eyebrow">10 · Cap 3 · Perfil del motociclista digital</div>
+      <div class="crumb"><span>10.2</span><span class="dot">·</span><b>Mapa de tipologías</b></div>
+    </header>
+    <div class="frame" style="padding-bottom:140px;">
+
+      <div style="margin-bottom:22px;">
+        <p class="t-eyebrow">Cinco tipologías dominantes en el corpus</p>
+        <p class="t-title" style="margin-top:8px;font-size:48px;">¿Quién habla de motos en digital?</p>
+      </div>
+
+      <!-- 5 tipologías: fila superior = motociclistas reales (cliente potencial MRM), fila inferior = no compradores -->
+      <div style="display:flex;flex-direction:column;gap:0;border:1px solid var(--n-100);flex:1;min-height:0;">
+
+        <!-- Fila superior · 3 perfiles de motociclista real -->
+        <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:0;flex:1;min-height:0;border-bottom:1px solid var(--n-100);">
+
+          <!-- A · El motociclista de uso cotidiano -->
+          <div style="padding:26px 30px;border-right:1px solid var(--n-100);">
+            <div style="display:flex;align-items:center;gap:14px;margin-bottom:12px;">
+              <span style="font-family:var(--font-display);font-weight:900;font-size:42px;line-height:1;letter-spacing:-0.03em;color:var(--accent);">A</span>
+              <div>
+                <p style="font-family:var(--font-display);font-weight:900;font-size:23px;line-height:1.05;letter-spacing:-0.01em;">El motociclista de uso cotidiano</p>
+                <p style="font-size:14px;color:var(--n-500);margin-top:4px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;">Facebook · YouTube</p>
+              </div>
+            </div>
+            <p style="font-size:17px;line-height:1.45;color:var(--n-600);">Usa la moto para <b>transporte personal y traslado urbano diario</b>. Consume noticias locales, trámites (tenencia, placas) y comparativas de precio de piezas. Busca <span class="mono" style="font-size:15px;">refacciones accesibles y talleres cercanos</span>. 2.908 publicaciones de 1.723 autores en el período.</p>
+          </div>
+
+          <!-- B · El motociclista de trabajo / repartidor -->
+          <div style="padding:26px 30px;border-right:1px solid var(--n-100);background:var(--accent-soft);">
+            <div style="display:flex;align-items:center;gap:14px;margin-bottom:12px;">
+              <span style="font-family:var(--font-display);font-weight:900;font-size:42px;line-height:1;letter-spacing:-0.03em;color:var(--accent);">B</span>
+              <div>
+                <p style="font-family:var(--font-display);font-weight:900;font-size:23px;line-height:1.05;letter-spacing:-0.01em;">El motociclista de trabajo / repartidor</p>
+                <p style="font-size:14px;color:var(--n-500);margin-top:4px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;">Facebook · YouTube · TikTok</p>
+              </div>
+            </div>
+            <p style="font-size:17px;line-height:1.45;color:var(--n-600);">Vive de la moto: <b>reparto por app (DiDi, Uber, Rappi), mototaxi y mensajería</b>. Uso intensivo diario → desgaste acelerado y <span class="mono" style="font-size:15px;">recambio frecuente de piezas</span>. Conversa sobre costo de mantenimiento, durabilidad y condiciones de trabajo. 1.316 publicaciones · 304.938 interacciones.</p>
+          </div>
+
+          <!-- C · El biker aspiracional / entusiasta -->
+          <div style="padding:26px 30px;">
+            <div style="display:flex;align-items:center;gap:14px;margin-bottom:12px;">
+              <span style="font-family:var(--font-display);font-weight:900;font-size:42px;line-height:1;letter-spacing:-0.03em;color:var(--accent);">C</span>
+              <div>
+                <p style="font-family:var(--font-display);font-weight:900;font-size:23px;line-height:1.05;letter-spacing:-0.01em;">El biker aspiracional / entusiasta</p>
+                <p style="font-size:14px;color:var(--n-500);margin-top:4px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;">TikTok · YouTube · Instagram</p>
+              </div>
+            </div>
+            <p style="font-size:17px;line-height:1.45;color:var(--n-600);">Moto como estilo de vida e identidad. Sigue reviews, <span class="mono" style="font-size:15px;">custom builds</span> y viajes. Léxico técnico: cilindrada, torque, suspensión, escape. Interactúa con todas las marcas del mercado. 4.153 videos en TikTok con 19,5 M de interacciones — la mayor densidad de engagement del corpus.</p>
+          </div>
+
+        </div>
+
+        <!-- Fila inferior · 2 perfiles que NO son comprador -->
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:0;flex:1;min-height:0;">
+
+          <!-- D · El ciudadano reactivo -->
+          <div style="padding:26px 30px;border-right:1px solid var(--n-100);">
+            <div style="display:flex;align-items:center;gap:14px;margin-bottom:12px;">
+              <span style="font-family:var(--font-display);font-weight:900;font-size:42px;line-height:1;letter-spacing:-0.03em;color:var(--n-400);">D</span>
+              <div>
+                <p style="font-family:var(--font-display);font-weight:900;font-size:23px;line-height:1.05;letter-spacing:-0.01em;">El ciudadano reactivo</p>
+                <p style="font-size:14px;color:var(--n-500);margin-top:4px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;">X / Twitter</p>
+              </div>
+            </div>
+            <p style="font-size:17px;line-height:1.45;color:var(--n-600);">No es motociclista. La moto aparece como actor de conflictos viales, debates políticos o hechos de seguridad. Lenguaje emocional y de denuncia. Alto volumen de reposteo (9.172 publicaciones) sin consumir contenido especializado de producto.</p>
+          </div>
+
+          <!-- E · El actor institucional / mediático -->
+          <div style="padding:26px 30px;">
+            <div style="display:flex;align-items:center;gap:14px;margin-bottom:12px;">
+              <span style="font-family:var(--font-display);font-weight:900;font-size:42px;line-height:1;letter-spacing:-0.03em;color:var(--n-400);">E</span>
+              <div>
+                <p style="font-family:var(--font-display);font-weight:900;font-size:23px;line-height:1.05;letter-spacing:-0.01em;">El actor institucional / mediático</p>
+                <p style="font-size:14px;color:var(--n-500);margin-top:4px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;">Facebook · YouTube · News</p>
+              </div>
+            </div>
+            <p style="font-size:17px;line-height:1.45;color:var(--n-600);">Medios, cuentas de noticias regionales y autoridades: 8.044 publicaciones con 1.674.927 interacciones (radioformulamx: 226.555 int en 23 publicaciones). Encuadra la moto como riesgo vial o instrumento del crimen. No es usuario-motociclista; es amplificador del contexto.</p>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+    <footer class="slide-footer">
+      <span>10 · Cap 3 · Perfil del motociclista digital</span>
+      <span class="right"><span style="font-size:18px;font-weight:700;letter-spacing:0.08em;color:var(--n-400);">artool.</span></span>
+    </footer>
+  </div>
+</section>
+<section data-label="10.3 Zoom A · Motociclista de uso cotidiano">
+  <div class="slide">
+    <header class="slide-header">
+      <div class="eyebrow">10 · Cap 3 · Perfil del motociclista digital</div>
+      <div class="crumb"><span>10.3</span><span class="dot">·</span><b>Zoom · Tipología A · Cotidiano</b></div>
+    </header>
+    <div class="frame" style="padding-top:32px;padding-bottom:140px;flex-direction:column;gap:20px;">
+
+      <div style="display:flex;align-items:baseline;justify-content:space-between;border-bottom:3px solid var(--accent);padding-bottom:16px;">
+        <div style="display:flex;align-items:baseline;gap:20px;">
+          <span style="font-family:var(--font-display);font-weight:900;font-size:64px;letter-spacing:-0.03em;color:var(--accent);">A</span>
+          <p style="font-family:var(--font-display);font-weight:900;font-size:40px;letter-spacing:-0.02em;">El motociclista de uso cotidiano</p>
+        </div>
+        <p style="font-size:18px;color:var(--n-500);font-weight:600;">2.908 publicaciones · 1.723 autores · 151.846 interacciones</p>
+      </div>
+
+      <div style="display:flex;gap:56px;flex:1;min-height:0;">
+
+        <!-- Ficha -->
+        <div style="flex:1.1;">
+          <table class="tbl" style="font-size:17px;">
+            <tbody>
+              <tr>
+                <td style="width:150px;font-weight:700;color:var(--n-500);font-size:13px;letter-spacing:0.06em;text-transform:uppercase;padding-left:0;vertical-align:top;">Intereses</td>
+                <td style="padding-left:16px;line-height:1.45;">Mantener la moto andando al menor costo: precios y disponibilidad de piezas, talleres confiables, trámites (tenencia, verificación, placas) y noticias locales que afectan su traslado diario.</td>
+              </tr>
+              <tr>
+                <td style="font-weight:700;color:var(--n-500);font-size:13px;letter-spacing:0.06em;text-transform:uppercase;padding-left:0;vertical-align:top;">Marcas que menciona</td>
+                <td style="padding-left:16px;line-height:1.45;"><b>Italika domina por lejos (239 menciones)</b>; le siguen Honda (71), Bajaj/Pulsar (30) y Suzuki (28). Es el parque popular mexicano hablando de sí mismo.</td>
+              </tr>
+              <tr>
+                <td style="font-weight:700;color:var(--n-500);font-size:13px;letter-spacing:0.06em;text-transform:uppercase;padding-left:0;vertical-align:top;">¿Habla de repuestos?</td>
+                <td style="padding-left:16px;line-height:1.45;"><b style="color:var(--accent);">Sí — el 38% de sus publicaciones</b> menciona refacciones o mantenimiento: la tasa más alta de todos los perfiles. Es conversación transaccional: qué pieza, dónde y a cuánto.</td>
+              </tr>
+              <tr>
+                <td style="font-weight:700;color:var(--n-500);font-size:13px;letter-spacing:0.06em;text-transform:uppercase;padding-left:0;vertical-align:top;">Piezas que menciona</td>
+                <td style="padding-left:16px;line-height:1.45;">Llantas (151) · batería / eléctrico (77) · frenos y balatas (76) · escape (59) · aceite (56) · cadena / kit de arrastre (32) · filtros (22). Recambio de alta rotación, no upgrade.</td>
+              </tr>
+              <tr>
+                <td style="font-weight:700;color:var(--n-500);font-size:13px;letter-spacing:0.06em;text-transform:uppercase;padding-left:0;border-bottom:0;vertical-align:top;">¿Crea contenido?</td>
+                <td style="padding-left:16px;border-bottom:0;line-height:1.45;">No como creador: cuentas personales de bajo alcance que preguntan, comentan y comparten. Es la <b>audiencia</b> de las academias de mecánica y las páginas regionales — consume mucho más de lo que produce.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Derecha: representativos + lectura -->
+        <div style="flex:0.9;display:flex;flex-direction:column;gap:18px;">
+          <div style="border:1px solid var(--n-100);padding:20px 24px;">
+            <p style="font-weight:700;font-size:14px;letter-spacing:0.1em;text-transform:uppercase;color:var(--n-500);margin-bottom:12px;">Conducta representativa</p>
+            <p style="font-size:18px;line-height:1.5;color:var(--n-600);">Preguntas directas de precio y disponibilidad (<span class="mono" style="font-size:15px;">"¿dónde consigo la cadena?"</span>), celebración del arreglo propio (<span class="mono" style="font-size:15px;">"bajé yo mismo el motor de mi moto… crucen los dedos"</span>) y consumo masivo de tutoriales de mantenimiento básico en YouTube y TikTok (la audiencia que da 580.206 interacciones a las academias de mecánica).</p>
+          </div>
+          <div style="padding:18px 22px;border-left:4px solid var(--accent);background:var(--n-50);flex:1;">
+            <p style="font-weight:700;font-size:14px;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;">Lectura para MRM</p>
+            <p style="font-size:18px;line-height:1.5;color:var(--ink);">Es el perfil que habla exactamente del catálogo core de una refaccionaria — llantas, batería, frenos, aceite — y lo hace en clave de precio y urgencia. No hay que crearle la necesidad: hay que aparecer cuando pregunta, con respuesta de disponibilidad inmediata en Facebook y YouTube.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <footer class="slide-footer">
+      <span>10 · Cap 3 · Perfil del motociclista digital</span>
+      <span class="right"><span style="font-size:18px;font-weight:700;letter-spacing:0.08em;color:var(--n-400);">artool.</span></span>
+    </footer>
+  </div>
+</section>
+<section data-label="10.4 Zoom B · Motociclista de trabajo / repartidor">
+  <div class="slide">
+    <header class="slide-header">
+      <div class="eyebrow">10 · Cap 3 · Perfil del motociclista digital</div>
+      <div class="crumb"><span>10.4</span><span class="dot">·</span><b>Zoom · Tipología B · Repartidor</b></div>
+    </header>
+    <div class="frame" style="padding-top:32px;padding-bottom:140px;flex-direction:column;gap:20px;">
+
+      <div style="display:flex;align-items:baseline;justify-content:space-between;border-bottom:3px solid var(--accent);padding-bottom:16px;">
+        <div style="display:flex;align-items:baseline;gap:20px;">
+          <span style="font-family:var(--font-display);font-weight:900;font-size:64px;letter-spacing:-0.03em;color:var(--accent);">B</span>
+          <p style="font-family:var(--font-display);font-weight:900;font-size:40px;letter-spacing:-0.02em;">El motociclista de trabajo / repartidor</p>
+        </div>
+        <p style="font-size:18px;color:var(--n-500);font-weight:600;">1.316 publicaciones · 992 autores · 304.938 int (+ 44 videos TikTok · 194.305 int)</p>
+      </div>
+
+      <div style="display:flex;gap:56px;flex:1;min-height:0;">
+
+        <!-- Ficha -->
+        <div style="flex:1.1;">
+          <table class="tbl" style="font-size:17px;">
+            <tbody>
+              <tr>
+                <td style="width:150px;font-weight:700;color:var(--n-500);font-size:13px;letter-spacing:0.06em;text-transform:uppercase;padding-left:0;vertical-align:top;">Intereses</td>
+                <td style="padding-left:16px;line-height:1.45;">La moto como herramienta de ingreso: condiciones de las apps de reparto (DiDi, Uber Eats, Rappi), seguridad en la calle (robos y estafas a repartidores), costo de mantener el vehículo y solidaridad de gremio.</td>
+              </tr>
+              <tr>
+                <td style="font-weight:700;color:var(--n-500);font-size:13px;letter-spacing:0.06em;text-transform:uppercase;padding-left:0;vertical-align:top;">Marcas que menciona</td>
+                <td style="padding-left:16px;line-height:1.45;">Italika (74), Honda (28), Vento (15) y Bajaj/Pulsar (14): motos de trabajo accesibles. La marca importa menos que el costo por kilómetro.</td>
+              </tr>
+              <tr>
+                <td style="font-weight:700;color:var(--n-500);font-size:13px;letter-spacing:0.06em;text-transform:uppercase;padding-left:0;vertical-align:top;">¿Habla de repuestos?</td>
+                <td style="padding-left:16px;line-height:1.45;">El 7% de sus publicaciones menciona piezas — menos que el cotidiano, pero con un matiz clave: cuando lo hace, es <b>urgente y en servicio</b> (<span class="mono" style="font-size:15px;">"se me ponchó la llanta"</span> en pleno reparto, 13.810 int).</td>
+              </tr>
+              <tr>
+                <td style="font-weight:700;color:var(--n-500);font-size:13px;letter-spacing:0.06em;text-transform:uppercase;padding-left:0;vertical-align:top;">Piezas que menciona</td>
+                <td style="padding-left:16px;line-height:1.45;">Llantas, frenos, cadena, aceite y batería — el kit de desgaste del uso intensivo. Su consumo real de piezas supera por mucho lo que publica: el desgaste es diario aunque el post no lo sea.</td>
+              </tr>
+              <tr>
+                <td style="font-weight:700;color:var(--n-500);font-size:13px;letter-spacing:0.06em;text-transform:uppercase;padding-left:0;border-bottom:0;vertical-align:top;">¿Crea contenido?</td>
+                <td style="padding-left:16px;border-bottom:0;line-height:1.45;"><b style="color:var(--accent);">Sí, y con potencia viral:</b> el motovlog de repartidor es un género en ascenso. Charly Galicia logró 93.207 interacciones con un solo video ("devolví una cartera en la madrugada"); en TikTok, cuentas como axelandamoto documentan el oficio a diario.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Derecha -->
+        <div style="flex:0.9;display:flex;flex-direction:column;gap:18px;">
+          <div style="border:1px solid var(--n-100);padding:20px 24px;">
+            <p style="font-weight:700;font-size:14px;letter-spacing:0.1em;text-transform:uppercase;color:var(--n-500);margin-bottom:12px;">Conducta representativa</p>
+            <p style="font-size:18px;line-height:1.5;color:var(--n-600);">Humor de oficio y crónica del día a día (<span class="mono" style="font-size:15px;">"para hacer DiDi moto, obvio"</span>, 26.252 int), denuncias de estafas y robos al gremio (11.969 int) e historias humanas que el público general celebra — el repartidor genera empatía transversal, no rechazo.</p>
+          </div>
+          <div style="padding:18px 22px;border-left:4px solid var(--accent);background:var(--n-50);flex:1;">
+            <p style="font-weight:700;font-size:14px;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;">Lectura para MRM</p>
+            <p style="font-size:18px;line-height:1.5;color:var(--ink);">Es el cliente de mayor frecuencia de compra del mercado: cada día de uso intensivo acerca el siguiente recambio, y cada hora de moto parada es ingreso perdido. El mensaje ganador no es lifestyle: es "pieza hoy, garantía y precio de trabajo". Los grupos de reparto en Facebook y los repartidores-creadores son el canal directo.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <footer class="slide-footer">
+      <span>10 · Cap 3 · Perfil del motociclista digital</span>
+      <span class="right"><span style="font-size:18px;font-weight:700;letter-spacing:0.08em;color:var(--n-400);">artool.</span></span>
+    </footer>
+  </div>
+</section>
+<section data-label="10.5 Zoom C · Biker aspiracional / entusiasta">
+  <div class="slide">
+    <header class="slide-header">
+      <div class="eyebrow">10 · Cap 3 · Perfil del motociclista digital</div>
+      <div class="crumb"><span>10.5</span><span class="dot">·</span><b>Zoom · Tipología C · Entusiasta</b></div>
+    </header>
+    <div class="frame" style="padding-top:32px;padding-bottom:140px;flex-direction:column;gap:20px;">
+
+      <div style="display:flex;align-items:baseline;justify-content:space-between;border-bottom:3px solid var(--accent);padding-bottom:16px;">
+        <div style="display:flex;align-items:baseline;gap:20px;">
+          <span style="font-family:var(--font-display);font-weight:900;font-size:64px;letter-spacing:-0.03em;color:var(--accent);">C</span>
+          <p style="font-family:var(--font-display);font-weight:900;font-size:40px;letter-spacing:-0.02em;">El biker aspiracional / entusiasta</p>
+        </div>
+        <p style="font-size:18px;color:var(--n-500);font-weight:600;">4.153 videos TikTok · 1.014 autores · 19.495.993 int (+ 2.565 pubs esc. social)</p>
+      </div>
+
+      <div style="display:flex;gap:56px;flex:1;min-height:0;">
+
+        <!-- Ficha -->
+        <div style="flex:1.1;">
+          <table class="tbl" style="font-size:17px;">
+            <tbody>
+              <tr>
+                <td style="width:150px;font-weight:700;color:var(--n-500);font-size:13px;letter-spacing:0.06em;text-transform:uppercase;padding-left:0;vertical-align:top;">Intereses</td>
+                <td style="padding-left:16px;line-height:1.45;">La moto como identidad: rutas y viajes, lanzamientos y comparativas de modelos, builds y customización, rodadas y comunidad. El 74,8% de los videos de la base TikTok contiene señales de este mundo lifestyle — y este perfil es quien lo produce.</td>
+              </tr>
+              <tr>
+                <td style="font-weight:700;color:var(--n-500);font-size:13px;letter-spacing:0.06em;text-transform:uppercase;padding-left:0;vertical-align:top;">Marcas que sigue</td>
+                <td style="padding-left:16px;line-height:1.45;">Todo el mercado, comparándolo: Italika (310 menciones · 2,3 M int), Yamaha (302 · 1,8 M), Kawasaki (227), Bajaj/Pulsar (224), KTM (196), Suzuki (173), CFMoto (111 · 994.799 int). Las marcas chinas emergentes existen casi solo en su conversación.</td>
+              </tr>
+              <tr>
+                <td style="font-weight:700;color:var(--n-500);font-size:13px;letter-spacing:0.06em;text-transform:uppercase;padding-left:0;vertical-align:top;">¿Habla de repuestos?</td>
+                <td style="padding-left:16px;line-height:1.45;">El 6% de sus videos — pero son los repuestos de <b>mejora, no de reposición</b>: y con la interacción más alta del corpus por mención de pieza.</td>
+              </tr>
+              <tr>
+                <td style="font-weight:700;color:var(--n-500);font-size:13px;letter-spacing:0.06em;text-transform:uppercase;padding-left:0;vertical-align:top;">Piezas que menciona</td>
+                <td style="padding-left:16px;line-height:1.45;">Llantas (33) · frenos (21) · carburación e inyección (17) · suspensión (15) · cadena (12) · escape (10) · clutch (10) · rines (9). Rendimiento, sonido y estética antes que precio.</td>
+              </tr>
+              <tr>
+                <td style="font-weight:700;color:var(--n-500);font-size:13px;letter-spacing:0.06em;text-transform:uppercase;padding-left:0;border-bottom:0;vertical-align:top;">¿Crea contenido?</td>
+                <td style="padding-left:16px;border-bottom:0;line-height:1.45;"><b style="color:var(--accent);">Es el perfil creador por excelencia</b>, con dos capas: cabezas visibles — bike.knights (634 videos · 6,1 M int · 237.766 seguidores), baic.naits (344 · 2,9 M), riviker (214.534 seguidores), BIKERSLIFE en YouTube (44.256 int en 7 posts) — y una base enorme de microcreadores: solo el 2% de los autores supera los 10.000 seguidores.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Derecha -->
+        <div style="flex:0.9;display:flex;flex-direction:column;gap:18px;">
+          <div style="border:1px solid var(--n-100);padding:20px 24px;">
+            <p style="font-weight:700;font-size:14px;letter-spacing:0.1em;text-transform:uppercase;color:var(--n-500);margin-bottom:12px;">Conducta representativa</p>
+            <p style="font-size:18px;line-height:1.5;color:var(--n-600);">Celebra lanzamientos como eventos (Vort-X 500: 262.636 int; 300Z: 121.172 int), documenta sus builds por etapas, debate marca contra marca y convierte el accesorio en outfit. Mezcla español e inglés técnico (<span class="mono" style="font-size:15px;">"setup de suspensión", "build limpia"</span>).</p>
+          </div>
+          <div style="padding:18px 22px;border-left:4px solid var(--accent);background:var(--n-50);flex:1;">
+            <p style="font-weight:700;font-size:14px;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;">Lectura para MRM</p>
+            <p style="font-size:18px;line-height:1.5;color:var(--ink);">No es el comprador de mayor frecuencia, pero sí el prescriptor: lo que recomienda, la comunidad lo compra. Activarlo no requiere pauta masiva — requiere piezas de upgrade en catálogo y colaboraciones con los creadores que ya concentran millones de interacciones.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <footer class="slide-footer">
+      <span>10 · Cap 3 · Perfil del motociclista digital</span>
+      <span class="right"><span style="font-size:18px;font-weight:700;letter-spacing:0.08em;color:var(--n-400);">artool.</span></span>
+    </footer>
+  </div>
+</section>
+<section data-label="10.6 Zoom D · Ciudadano reactivo">
+  <div class="slide">
+    <header class="slide-header">
+      <div class="eyebrow">10 · Cap 3 · Perfil del motociclista digital</div>
+      <div class="crumb"><span>10.6</span><span class="dot">·</span><b>Zoom · Tipología D · Reactivo</b></div>
+    </header>
+    <div class="frame" style="padding-top:32px;padding-bottom:140px;flex-direction:column;gap:20px;">
+
+      <div style="display:flex;align-items:baseline;justify-content:space-between;border-bottom:3px solid var(--n-300);padding-bottom:16px;">
+        <div style="display:flex;align-items:baseline;gap:20px;">
+          <span style="font-family:var(--font-display);font-weight:900;font-size:64px;letter-spacing:-0.03em;color:var(--n-400);">D</span>
+          <p style="font-family:var(--font-display);font-weight:900;font-size:40px;letter-spacing:-0.02em;">El ciudadano reactivo</p>
+        </div>
+        <p style="font-size:18px;color:var(--n-500);font-weight:600;">9.172 publicaciones · 3.230 autores · 485.445 interacciones · epicentro en X</p>
+      </div>
+
+      <div style="display:flex;gap:56px;flex:1;min-height:0;">
+
+        <!-- Ficha -->
+        <div style="flex:1.1;">
+          <table class="tbl" style="font-size:17px;">
+            <tbody>
+              <tr>
+                <td style="width:150px;font-weight:700;color:var(--n-500);font-size:13px;letter-spacing:0.06em;text-transform:uppercase;padding-left:0;vertical-align:top;">Intereses</td>
+                <td style="padding-left:16px;line-height:1.45;">La moto como tema de opinión, no de uso: debate político (Olinia vs Italika), reacción a noticias de seguridad y quejas de convivencia vial. Su interés es la controversia, no el vehículo.</td>
+              </tr>
+              <tr>
+                <td style="font-weight:700;color:var(--n-500);font-size:13px;letter-spacing:0.06em;text-transform:uppercase;padding-left:0;vertical-align:top;">Marcas que menciona</td>
+                <td style="padding-left:16px;line-height:1.45;">Prácticamente solo Italika (97 menciones en X) — y por motivo político, no de producto. Ninguna otra marca supera las 11 menciones en su conversación.</td>
+              </tr>
+              <tr>
+                <td style="font-weight:700;color:var(--n-500);font-size:13px;letter-spacing:0.06em;text-transform:uppercase;padding-left:0;vertical-align:top;">¿Habla de repuestos?</td>
+                <td style="padding-left:16px;line-height:1.45;"><b>No: cero menciones de refacciones o piezas</b> en sus 2.996 publicaciones de individuos en X. Es el único perfil sin ninguna señal transaccional.</td>
+              </tr>
+              <tr>
+                <td style="font-weight:700;color:var(--n-500);font-size:13px;letter-spacing:0.06em;text-transform:uppercase;padding-left:0;border-bottom:0;vertical-align:top;">¿Crea contenido?</td>
+                <td style="padding-left:16px;border-bottom:0;line-height:1.45;">Reposta y comenta más de lo que produce. Las voces con alcance en su espacio son cronistas policiales y comentaristas políticos — amplificadores del contexto, no de la categoría.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Derecha -->
+        <div style="flex:0.9;display:flex;flex-direction:column;gap:18px;">
+          <div style="border:1px solid var(--n-100);padding:20px 24px;">
+            <p style="font-weight:700;font-size:14px;letter-spacing:0.1em;text-transform:uppercase;color:var(--n-500);margin-bottom:12px;">Conducta representativa</p>
+            <p style="font-size:18px;line-height:1.5;color:var(--n-600);">Reacción en cadena a la noticia del día: el debate Olinia concentra sus piezas de mayor interacción (10.843 int la más alta). El tono es de sarcasmo y denuncia; la moto es el pretexto del argumento, nunca el objeto de interés.</p>
+          </div>
+          <div style="padding:18px 22px;border-left:4px solid var(--n-300);background:var(--n-50);flex:1;">
+            <p style="font-weight:700;font-size:14px;letter-spacing:0.1em;text-transform:uppercase;color:var(--n-500);margin-bottom:10px;">Lectura para MRM</p>
+            <p style="font-size:18px;line-height:1.5;color:var(--ink);">Es el perfil más ruidoso y el menos valioso comercialmente: no compra, no pregunta, no recomienda. Invertir contenido o pauta frente a él no tiene retorno para una refaccionaria. Su única utilidad es de monitoreo: anticipar controversias de categoría que puedan tocar a las marcas.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <footer class="slide-footer">
+      <span>10 · Cap 3 · Perfil del motociclista digital</span>
+      <span class="right"><span style="font-size:18px;font-weight:700;letter-spacing:0.08em;color:var(--n-400);">artool.</span></span>
+    </footer>
+  </div>
+</section>
+<section data-label="10.7 Contenido e interacción por perfil">
+  <div class="slide">
+    <header class="slide-header">
+      <div class="eyebrow">10 · Cap 3 · Perfil del motociclista digital</div>
+      <div class="crumb"><span>10.7</span><span class="dot">·</span><b>Contenido de mayor interacción por tipología</b></div>
+    </header>
+    <div class="frame" style="padding-bottom:140px;">
+
+      <div style="margin-bottom:32px;">
+        <p class="t-eyebrow">¿Con qué interactúa cada perfil?</p>
+        <p class="t-title" style="margin-top:8px;font-size:52px;">El formato define el perfil</p>
+      </div>
+
+      <!-- Tabla de contenido vs tipología -->
+      <table class="tbl" style="font-size:19px;flex:1;">
+        <colgroup>
+          <col style="width:250px;">
+          <col style="width:170px;">
+          <col style="width:170px;">
+          <col style="width:170px;">
+          <col style="width:170px;">
+          <col>
+        </colgroup>
+        <thead>
+          <tr>
+            <th>Formato de contenido</th>
+            <th class="num">A · Cotidiano</th>
+            <th class="num" style="color:var(--accent);">B · Repartidor</th>
+            <th class="num">C · Entusiasta</th>
+            <th class="num">D · Reactivo</th>
+            <th>Señal de relevancia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="strong">Tutoriales de mantenimiento</td>
+            <td class="num"><span style="color:var(--accent);font-weight:700;">●●●</span></td>
+            <td class="num"><span style="color:var(--accent);font-weight:700;">●●●</span></td>
+            <td class="num"><span style="color:var(--accent);font-weight:700;">●●●</span></td>
+            <td class="num"><span style="color:var(--n-300);">○○○</span></td>
+            <td>El género con demanda transversal: 6 contenidos sobre 20.000 int cada uno. A por ahorro, B por operación, C por técnica.</td>
+          </tr>
+          <tr>
+            <td class="strong">Reviews y lanzamientos</td>
+            <td class="num"><span style="color:var(--n-300);">●○○</span></td>
+            <td class="num"><span style="color:var(--n-300);">●○○</span></td>
+            <td class="num"><span style="color:var(--accent);font-weight:700;">●●●</span></td>
+            <td class="num"><span style="color:var(--n-300);">○○○</span></td>
+            <td>Vort-X 500 (262.636 int) y 300Z (121.172 int): los lanzamientos son los eventos del entusiasta.</td>
+          </tr>
+          <tr>
+            <td class="strong">Refacciones y precios</td>
+            <td class="num"><span style="color:var(--accent);font-weight:700;">●●●</span></td>
+            <td class="num"><span style="color:var(--accent);font-weight:700;">●●●</span></td>
+            <td class="num"><span style="color:var(--n-500);">●●○</span></td>
+            <td class="num"><span style="color:var(--n-300);">○○○</span></td>
+            <td>El 38% de la conversación del cotidiano. Llantas, batería, frenos y aceite — el catálogo core de MRM.</td>
+          </tr>
+          <tr>
+            <td class="strong">Customización y builds</td>
+            <td class="num"><span style="color:var(--n-300);">●○○</span></td>
+            <td class="num"><span style="color:var(--n-300);">●○○</span></td>
+            <td class="num"><span style="color:var(--accent);font-weight:700;">●●●</span></td>
+            <td class="num"><span style="color:var(--n-300);">○○○</span></td>
+            <td>1.088.927 int en TikTok. El build por etapas es lista de compras pública.</td>
+          </tr>
+          <tr>
+            <td class="strong">Rodadas y comunidad</td>
+            <td class="num"><span style="color:var(--n-500);">●●○</span></td>
+            <td class="num"><span style="color:var(--n-500);">●●○</span></td>
+            <td class="num"><span style="color:var(--accent);font-weight:700;">●●●</span></td>
+            <td class="num"><span style="color:var(--n-300);">○○○</span></td>
+            <td>8,9% de los videos de TikTok (1.401.304 int). Cohesión de comunidad y pertenencia.</td>
+          </tr>
+          <tr style="border-bottom:0;">
+            <td class="strong" style="border-bottom:0;">Humor biker / de oficio</td>
+            <td class="num" style="border-bottom:0;"><span style="color:var(--n-500);">●●○</span></td>
+            <td class="num" style="border-bottom:0;"><span style="color:var(--accent);font-weight:700;">●●●</span></td>
+            <td class="num" style="border-bottom:0;"><span style="color:var(--n-500);">●●○</span></td>
+            <td class="num" style="border-bottom:0;"><span style="color:var(--n-500);">●●○</span></td>
+            <td style="border-bottom:0;">El formato más viral del corpus (#2 y #4 del top 10). Vehículo natural para mensajes de marca sin fricción.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p style="font-size:17px;color:var(--n-400);margin-top:16px;">●●● Alta interacción · ●●○ Media · ●○○ Baja · ○○○ Prácticamente nula — lectura derivada de la clasificación temática y de engagement por perfil en ambas bases</p>
+
+    </div>
+    <footer class="slide-footer">
+      <span>10 · Cap 3 · Perfil del motociclista digital</span>
+      <span class="right"><span style="font-size:18px;font-weight:700;letter-spacing:0.08em;color:var(--n-400);">artool.</span></span>
+    </footer>
+  </div>
+</section>
+<section data-label="10.8 Match de cada perfil con MRM">
+  <div class="slide">
+    <header class="slide-header">
+      <div class="eyebrow">10 · Cap 3 · Perfil del motociclista digital</div>
+      <div class="crumb"><span>10.8</span><span class="dot">·</span><b>Conclusión · Match de cada perfil con MRM</b></div>
+    </header>
+    <div class="frame" style="padding-top:32px;padding-bottom:140px;flex-direction:column;gap:24px;">
+
+      <div style="display:flex; flex-direction:column; gap:8px;">
+        <p class="t-eyebrow">Lo que MRM vende (refacciones multi-marca) frente a lo que cada perfil necesita</p>
+        <h2 class="t-title" style="font-size:46px;">Tres perfiles compran, uno prescribe el doble, uno no sirve</h2>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:0;flex:1;min-height:0;border:1px solid var(--n-100);">
+
+        <!-- A -->
+        <div style="padding:26px 28px;border-right:1px solid var(--n-100);display:flex;flex-direction:column;gap:14px;">
+          <div>
+            <span style="font-family:var(--font-display);font-weight:900;font-size:40px;color:var(--accent);">A</span>
+            <p style="font-family:var(--font-display);font-weight:900;font-size:22px;line-height:1.05;margin-top:6px;">Cotidiano</p>
+          </div>
+          <span class="pill pill--pos" style="align-self:flex-start;font-size:14px;font-weight:700;">Match directo · alto</span>
+          <p style="font-size:16.5px;line-height:1.45;color:var(--n-600);flex:1;">Habla de las piezas exactas del catálogo core de MRM (llantas, batería, frenos, aceite) en clave de precio y disponibilidad. El 38% de su conversación ya es transaccional.</p>
+          <div style="border-top:2px solid var(--accent);padding-top:10px;">
+            <p style="font-size:15px;line-height:1.4;color:var(--ink);"><b>Recomendación:</b> responder su pregunta antes que nadie — contenido de precio/disponibilidad y guías básicas en Facebook y YouTube. Es volumen de venta recurrente.</p>
+          </div>
+        </div>
+
+        <!-- B -->
+        <div style="padding:26px 28px;border-right:1px solid var(--n-100);display:flex;flex-direction:column;gap:14px;background:var(--accent-soft);">
+          <div>
+            <span style="font-family:var(--font-display);font-weight:900;font-size:40px;color:var(--accent);">B</span>
+            <p style="font-family:var(--font-display);font-weight:900;font-size:22px;line-height:1.05;margin-top:6px;">Repartidor</p>
+          </div>
+          <span class="pill pill--pos" style="align-self:flex-start;font-size:14px;font-weight:700;">Match por recurrencia · el más alto</span>
+          <p style="font-size:16.5px;line-height:1.45;color:var(--n-600);flex:1;">Uso intensivo diario = recambio constante del kit de desgaste. Compra urgente: cada hora sin moto es ingreso perdido. El mayor valor de vida de cliente para una refaccionaria.</p>
+          <div style="border-top:2px solid var(--accent);padding-top:10px;">
+            <p style="font-size:15px;line-height:1.4;color:var(--ink);"><b>Recomendación:</b> oferta de gremio — kit repartidor de alta rotación, atención exprés y garantía. Canal: grupos de reparto en Facebook y repartidores-creadores.</p>
+          </div>
+        </div>
+
+        <!-- C -->
+        <div style="padding:26px 28px;border-right:1px solid var(--n-100);display:flex;flex-direction:column;gap:14px;">
+          <div>
+            <span style="font-family:var(--font-display);font-weight:900;font-size:40px;color:var(--accent);">C</span>
+            <p style="font-family:var(--font-display);font-weight:900;font-size:22px;line-height:1.05;margin-top:6px;">Entusiasta</p>
+          </div>
+          <span class="pill pill--pos" style="align-self:flex-start;font-size:14px;font-weight:700;">Match prescriptor · medio-alto</span>
+          <p style="font-size:16.5px;line-height:1.45;color:var(--n-600);flex:1;">Compra piezas de mejora (suspensión, escape, rines, carburación) y además recomienda: sus 19,5 M de interacciones en TikTok son el canal de influencia de toda la categoría.</p>
+          <div style="border-top:2px solid var(--accent);padding-top:10px;">
+            <p style="font-size:15px;line-height:1.4;color:var(--ink);"><b>Recomendación:</b> catálogo de upgrade y customización + colaboraciones con creadores (bike.knights, riviker, academias de mecánica). Compra menos veces, pero arrastra a los demás.</p>
+          </div>
+        </div>
+
+        <!-- D -->
+        <div style="padding:26px 28px;display:flex;flex-direction:column;gap:14px;">
+          <div>
+            <span style="font-family:var(--font-display);font-weight:900;font-size:40px;color:var(--n-400);">D</span>
+            <p style="font-family:var(--font-display);font-weight:900;font-size:22px;line-height:1.05;margin-top:6px;">Reactivo</p>
+          </div>
+          <span class="pill pill--neg" style="align-self:flex-start;font-size:14px;font-weight:700;">Sin match comercial</span>
+          <p style="font-size:16.5px;line-height:1.45;color:var(--n-600);flex:1;">Cero menciones de piezas en su conversación. No es motociclista, no compra y no prescribe. Su volumen (9.172 publicaciones) es ruido de contexto, no mercado.</p>
+          <div style="border-top:2px solid var(--n-300);padding-top:10px;">
+            <p style="font-size:15px;line-height:1.4;color:var(--ink);"><b>Recomendación:</b> no invertir contenido ni pauta. Solo monitoreo de controversias de categoría que puedan escalar.</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+    <footer class="slide-footer">
+      <span>10 · Cap 3 · Perfil del motociclista digital</span>
+      <span class="right"><span style="font-size:18px;font-weight:700;letter-spacing:0.08em;color:var(--n-400);">artool.</span></span>
+    </footer>
+  </div>
+</section>
+<section data-label="11.1 Cierre · Ideas accionables para MRM">
+  <div class="slide dark">
+    <header class="slide-header">
+      <div class="eyebrow" style="color:rgba(255,255,255,.55);">11 · Cierre</div>
+      <div class="crumb"><span style="color:rgba(255,255,255,.55);">11.1</span><span class="dot">·</span><b style="color:var(--paper);">Tres ideas accionables</b></div>
+    </header>
+    <div class="frame" style="padding-bottom:140px;">
+
+      <div style="margin-bottom:40px;">
+        <p class="t-eyebrow" style="color:rgba(255,255,255,.55);">Lo que las dos bases le dicen a MRM</p>
+        <p class="t-title" style="margin-top:8px;color:var(--paper);font-size:56px;">El motociclista-consumidor tiene perfil<br>claro — y nadie le vende refacciones ahí.</p>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:0;flex:1;min-height:0;">
+
+        <!-- Idea 1 -->
+        <div style="padding:32px 40px 32px 0;border-right:1px solid rgba(255,255,255,.1);">
+          <div style="border-top:3px solid var(--accent);padding-top:20px;margin-bottom:20px;">
+            <span style="font-family:var(--font-display);font-weight:900;font-size:64px;line-height:0.9;letter-spacing:-0.03em;color:var(--accent);">01</span>
+          </div>
+          <p style="font-family:var(--font-display);font-weight:900;font-size:30px;line-height:1.1;letter-spacing:-0.015em;color:var(--paper);margin-bottom:16px;">Abrir el frente TikTok primero</p>
+          <p style="font-size:22px;line-height:1.5;color:rgba(255,255,255,.7);">Con el 0,6% de las publicaciones del período, TikTok concentra el 48,1% de las interacciones (14.479 por video). El mantenimiento DIY y la customización ya son géneros masivos ahí — y ninguna refaccionaria es protagonista. El primero que llegue, se queda con el género.</p>
+        </div>
+
+        <!-- Idea 2 -->
+        <div style="padding:32px 40px;border-right:1px solid rgba(255,255,255,.1);">
+          <div style="border-top:3px solid rgba(255,255,255,.5);padding-top:20px;margin-bottom:20px;">
+            <span style="font-family:var(--font-display);font-weight:900;font-size:64px;line-height:0.9;letter-spacing:-0.03em;color:var(--paper);">02</span>
+          </div>
+          <p style="font-family:var(--font-display);font-weight:900;font-size:30px;line-height:1.1;letter-spacing:-0.015em;color:var(--paper);margin-bottom:16px;">Responder al cotidiano y al repartidor con utilidad</p>
+          <p style="font-size:22px;line-height:1.5;color:rgba(255,255,255,.7);">Las piezas más conversadas — llantas, luces, aceite, frenos, batería — son el catálogo core de MRM, y los perfiles A y B las preguntan en clave de precio y urgencia en Facebook y YouTube. Contenido de respuesta inmediata (<span class="mono" style="font-size:18px;">"tienes la pieza hoy"</span>) convierte conversación existente en venta.</p>
+        </div>
+
+        <!-- Idea 3 -->
+        <div style="padding:32px 0 32px 40px;">
+          <div style="border-top:3px solid rgba(255,255,255,.5);padding-top:20px;margin-bottom:20px;">
+            <span style="font-family:var(--font-display);font-weight:900;font-size:64px;line-height:0.9;letter-spacing:-0.03em;color:var(--paper);">03</span>
+          </div>
+          <p style="font-family:var(--font-display);font-weight:900;font-size:30px;line-height:1.1;letter-spacing:-0.015em;color:var(--paper);margin-bottom:16px;">Aliarse con los creadores que ya tienen la audiencia</p>
+          <p style="font-size:22px;line-height:1.5;color:rgba(255,255,255,.7);">Las academias de mecánica monetizan cursos con la pieza como protagonista; los entusiastas como bike.knights acumulan 6,1 M de interacciones; los vendedores-creadores ya venden motos por TikTok. El modelo está validado por terceros — falta la refaccionaria que ponga el producto.</p>
+        </div>
+
+      </div>
+
+    </div>
+    <footer class="slide-footer">
+      <span>11 · Cierre</span>
+      <span class="right"><span style="font-size:18px;font-weight:700;letter-spacing:0.08em;color:rgba(255,255,255,.45);">artool.</span></span>
+    </footer>
+  </div>
+</section>
+<section data-label="11.2 Cierre · Closing">
+  <div class="slide dark">
+    <div class="closing">
+
+      <!-- Top -->
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+        <div>
+          <p style="font-weight:700;font-size:16px;letter-spacing:0.18em;text-transform:uppercase;color:rgba(255,255,255,.45);">Moto Repuestos Monterrey · Monitoreo digital</p>
+          <p style="font-weight:700;font-size:16px;letter-spacing:0.18em;text-transform:uppercase;color:rgba(255,255,255,.3);margin-top:8px;">13 mayo – 11 junio 2026 · Escucha social + TikTok</p>
+        </div>
+        <div style="text-align:right;">
+          <p style="font-weight:700;font-size:16px;letter-spacing:0.18em;text-transform:uppercase;color:rgba(255,255,255,.35);">Uso interno · Confidencial</p>
+        </div>
+      </div>
+
+      <!-- Centro: tesis -->
+      <div style="display:flex;flex-direction:column;justify-content:center;">
+        <p style="font-weight:700;font-size:22px;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:32px;">Lectura central del reporte</p>
+        <h2 style="font-family:var(--font-display);font-weight:900;font-size:104px;line-height:0.93;letter-spacing:-0.04em;color:var(--paper);max-width:1600px;text-wrap:balance;">La nota roja hace el ruido; el mercado vive en el lifestyle.</h2>
+        <p style="font-size:30px;line-height:1.45;color:rgba(255,255,255,.7);max-width:1200px;margin-top:36px;">El 36,9% del corpus de escucha social es tragedia — pero donde el motociclista produce su propio contenido, la conversación es de mantenimiento, builds, lanzamientos y rutas, concentra casi la mitad de las interacciones del período y no tiene marca refaccionaria referente. Esa es la ventana para MRM.</p>
+      </div>
+
+      <!-- Bottom -->
+      <div style="display:flex;justify-content:space-between;align-items:flex-end;">
+        <p style="font-size:16px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,.35);">38.535 publicaciones · 6.928.671 interacciones · 15.067 autores únicos</p>
+        <div style="text-align:right;">
+          <p style="font-family:var(--font-display);font-weight:900;font-size:28px;letter-spacing:0.04em;color:rgba(255,255,255,.5);">artool.</p>
+          <p style="font-size:14px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,.3);margin-top:6px;">Preparado por Artool</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+</deck-stage>
+
+<div class="presenter-controls">
+  <button id="pres-prev" aria-label="Anterior">←</button>
+  <span class="counter"><span id="pres-i">1</span>/<span id="pres-n">32</span></span>
+  <button id="pres-next" aria-label="Siguiente">→</button>
+  <button id="pres-toggle">Presentar · F</button>
+</div>
+<script>
+(function () {
+  var slides = document.querySelectorAll('section[data-label]');
+  var i = 0;
+  var elI = document.getElementById('pres-i');
+  var elN = document.getElementById('pres-n');
+  var btn = document.getElementById('pres-toggle');
+  elN.textContent = slides.length;
+
+  function setSlide(n) {
+    i = Math.max(0, Math.min(slides.length - 1, n));
+    elI.textContent = i + 1;
+    if (document.body.classList.contains('presenting')) {
+      for (var k = 0; k < slides.length; k++) {
+        slides[k].classList.toggle('current', k === i);
+      }
+    } else {
+      slides[i].scrollIntoView({behavior: 'smooth', block: 'start'});
+    }
+  }
+  function toggle() {
+    var on = document.body.classList.toggle('presenting');
+    btn.textContent = on ? 'Salir · Esc' : 'Presentar · F';
+    if (on) {
+      for (var k = 0; k < slides.length; k++) slides[k].classList.toggle('current', k === i);
+      if (document.documentElement.requestFullscreen) {
+        document.documentElement.requestFullscreen().catch(function(){});
+      }
+    } else {
+      for (var k = 0; k < slides.length; k++) slides[k].classList.remove('current');
+      if (document.fullscreenElement) document.exitFullscreen();
+    }
+  }
+  document.getElementById('pres-prev').onclick = function () { setSlide(i - 1); };
+  document.getElementById('pres-next').onclick = function () { setSlide(i + 1); };
+  btn.onclick = toggle;
+
+  document.addEventListener('keydown', function (e) {
+    if (e.target.matches('input, textarea, select')) return;
+    var k = e.key;
+    if (k === 'ArrowRight' || k === ' ' || k === 'PageDown') { e.preventDefault(); setSlide(i + 1); }
+    else if (k === 'ArrowLeft' || k === 'PageUp') { e.preventDefault(); setSlide(i - 1); }
+    else if (k === 'Home') { e.preventDefault(); setSlide(0); }
+    else if (k === 'End') { e.preventDefault(); setSlide(slides.length - 1); }
+    else if ((k === 'f' || k === 'F') && !e.metaKey && !e.ctrlKey && !e.altKey) {
+      e.preventDefault(); toggle();
+    } else if (k === 'Escape' && document.body.classList.contains('presenting')) {
+      e.preventDefault(); toggle();
+    }
+  });
+
+  document.addEventListener('fullscreenchange', function () {
+    if (!document.fullscreenElement && document.body.classList.contains('presenting')) {
+      document.body.classList.remove('presenting');
+      for (var k = 0; k < slides.length; k++) slides[k].classList.remove('current');
+      btn.textContent = 'Presentar · F';
+    }
+  });
+})();
+</script>
+
+
+
+</body></html>
